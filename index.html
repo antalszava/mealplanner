@@ -27,7 +27,7 @@
 </head>
 <body>
 <header>
-  <h1>🍽️ Mit együnk? <small style="font-weight:400;color:var(--mute)">napi 5 recept</small></h1>
+  <h1>🍽️ Mit együnk? <small style="font-weight:400;color:var(--mute)">napi 10 recept</small></h1>
   <div class="bar">
     <label class="chip"><input type="checkbox" id="gf" checked> Gluténmentes</label>
     <label class="chip"><input type="checkbox" id="lf"> Laktózmentes</label>
@@ -37,7 +37,7 @@
 <div id="msg"></div>
 <main id="list"></main>
 <script>
-const PER_DAY = 5, HISTORY = 7;
+const PER_DAY = 10, HISTORY = 7;
 const DAY_MS = 864e5;
 let all = [], offset = 0; // offset: 0 = today, 1 = yesterday ...
 
@@ -86,7 +86,7 @@ function render(){
     const s=document.createElement('small');
     s.textContent=[r.category, r.minutes?r.minutes+' perc':''].filter(Boolean).join(' · ');
     const badges=document.createElement('div');
-    if(r.gf) badges.insertAdjacentHTML('beforeend','<span class="badge">GM</span>');
+    if(r.gf) badges.insertAdjacentHTML('beforeend',`<span class="badge" title="${r.gf_certified?'Nosalty gluténmentesként jelöli':'A hozzávalók alapján valószínűleg gluténmentes – ellenőrizd a címkéket!'}">${r.gf_certified?'GM ✓':'GM?'}</span>`);
     if(r.lf) badges.insertAdjacentHTML('beforeend','<span class="badge">LM</span>');
     t.append(b,s,badges); a.append(img,t); list.append(a);
   }
