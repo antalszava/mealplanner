@@ -1,0 +1,2720 @@
+[
+{
+"url": "https://www.nosalty.hu/recept/kokuszcsok-egyszeru",
+"title": "Kókuszcsók",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/SN/Eg/kokuszcsok-egyszeru.jpg?w=1200&h=1200&s=0c2fb88b90c892b45542c36ca6d204fe",
+"category": "kókuszcsók",
+"minutes": 30,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-tiramisu",
+"title": "Vegán tiramisu",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/jX/JM/vegan-tiramisu.jpeg?w=1200&h=1200&s=e474bf3554aea5ec931ca9f75542f7d2",
+"category": "tiramisu",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/padlizsankrem-egyszeruen",
+"title": "Padlizsánkrém egyszerűen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/yc/9p/padlizsankrem-egyszeruen.jpeg?w=1200&h=1200&s=81f968694129d00123db4ef37d72ddbb",
+"category": "padlizsánkrém",
+"minutes": 45,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/finomfozelek-egyszeru-gyors",
+"title": "Finomfőzelék egyszerűen és gyorsan",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Wz/G8/finomfozelek-egyszeru-gyors.jpg?w=1200&h=1200&s=9070cbf00ab3b40aaa3f1493e34fe565",
+"category": "finomfőzelék",
+"minutes": 50,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/sargaborso-fozelek",
+"title": "Sárgaborsó-főzelék",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/GY/Wg/sargaborso-fozelek.jpg?w=1200&h=1200&s=e97155995037ac9205d31746c40f0642",
+"category": "sárgaborsó-főzelék",
+"minutes": 90,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/glutenmentes-piskotatekercs-egyszeruen",
+"title": "Gluténmentes piskótatekercs egyszerűen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/nc/cU/glutenmentes-piskotatekercs-egyszeruen.jpg?w=1200&h=1200&s=f147c39c354b7fc533333dd2f81cf984",
+"category": "piskótatekercs",
+"minutes": 55,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/ropogos-hazi-halteperto-ponty-hasszelbol",
+"title": "Ropogós házi haltepertő",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/D3/p6/ropogos-hazi-halteperto-ponty-hasszelbol.jpg?w=1200&h=1200&s=0fd979b44bf311d1001bfe1989fd70b5",
+"category": "sült hal",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/sajtkremleves-sajt-leves",
+"title": "Sajtkrémleves",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/T8/nu/sajtkremleves-sajt-leves.jpg?w=1200&h=1200&s=b20b48c7e883913534150c2030399d22",
+"category": "sajtkrémleves",
+"minutes": 45,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/vorosborral-parolt-lilakaposzta",
+"title": "Vörösborral párolt lilakáposzta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Vo/po/vorosborral-parolt-lilakaposzta.jpeg?w=1200&h=1200&s=db6821881f1a49c35051ea50d434b2d5",
+"category": "párolt káposzta",
+"minutes": 50,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/nathaleves-brokkoli-csirkeleves",
+"title": "Náthaleves, a gyógyító brokkolis csirkeleves",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/G5/Q3/nathaleves-brokkoli-csirkeleves.jpg?w=1200&h=1200&s=edeaee33b2915c44dc84b754265c10d5",
+"category": "raguleves",
+"minutes": 55,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/selymes-zoldborsokremleves",
+"title": "Könnyű és selymes zöldborsókrémleves",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/vE/SX/selymes-zoldborsokremleves.jpeg?w=1200&h=1200&s=017de700ed13c505ab22cfa8ef95bb60",
+"category": "zöldségkrémleves",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/kiados-pulykaleves-pulykahusleves",
+"title": "Kiadós pulykahúsleves",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/8b/rX/kiados-pulykaleves-pulykahusleves.jpg?w=1200&h=1200&s=ec687c02ed0b06007e90a29143420b51",
+"category": "húsleves",
+"minutes": 190,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/kremes-burgonyapure",
+"title": "Krémes burgonyapüré",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Ge/EH/kremes-burgonyapure.jpeg?w=1200&h=1200&s=ad549be7d597d61bfbdad1e0b5bfca1f",
+"category": "krumpliköret",
+"minutes": 45,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/gesztenyekremleves",
+"title": "Gesztenyekrémleves",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/u2/07/gesztenyekremleves.jpg?w=1200&h=1200&s=f881c9380eb2cb03fb8581329c9e0f99",
+"category": "krémleves",
+"minutes": 50,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/glutenmentes-mezeskalacs",
+"title": "Gluténmentes mézeskalács",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/cF/9O/glutenmentes-mezeskalacs.jpg?w=1200&h=1200&s=e9b25a37ad1abb89eef40e7ee4010673",
+"category": "mézeskalács",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/egyszeru-kremes-gyumolcsleves",
+"title": "Selymes-krémes gyümölcsleves a nyár legjavából",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/ji/aS/egyszeru-kremes-gyumolcsleves.jpeg?w=1200&h=1200&s=cf660245007f7403cf81d8951944d674",
+"category": "gyümölcsleves",
+"minutes": 35,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/erdelyi-csorba",
+"title": "Erdélyi csorba",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/c4/HF/erdelyi-csorba.jpg?w=1200&h=1200&s=bf6ffe0a3cd25181e47ec6ae54015a58",
+"category": "gombócleves",
+"minutes": 80,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/stroganoff-belszin-marha-gomba-ragu",
+"title": "Stroganoff bélszín",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/RL/Bw/stroganoff-belszin-marha-gomba-ragu.jpg?w=1200&h=1200&s=ab69b1624aec9b42dd78358e3990690e",
+"category": "gombás húsok",
+"minutes": 60,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/laxpudding-sved-rakott-lazac-burgonya",
+"title": "Laxpudding, a svédek burgonyával rakott lazaca",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/g9/N4/laxpudding-sved-rakott-lazac-burgonya.jpg?w=1200&h=1200&s=ed9a1c25025e41bec8c11fd34f93f590",
+"category": "füstöltlazac-receptek",
+"minutes": 75,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/puliszka-kukoricadara",
+"title": "Hagyományos puliszka",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Cw/4O/puliszka-kukoricadara.jpg?w=1200&h=1200&s=1d8a45f2aa08856f702b7de18f3c1bed",
+"category": "puliszka",
+"minutes": 15,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/rakott-karfiol-egysztaretel-schoblocher-barbi",
+"title": "Cuccos rakott karfiol, ahogy Schoblocher Barbi készíti",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/qI/km/rakott-karfiol-egysztaretel-schoblocher-barbi.jpg?w=1200&h=1200&s=bb0437e33c5b72b807a97d792bd39137",
+"category": "rakott karfiol",
+"minutes": 80,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-krumplifozelek-hagyma",
+"title": "Vegán krumplifőzelék sokhagymásan",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/i3/st/vegan-krumplifozelek-hagyma.jpg?w=1200&h=1200&s=74ed0a00ffe8233ff276b939c1167371",
+"category": "krumplifőzelék",
+"minutes": 55,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/lencsefozelek-tejmentesen",
+"title": "Lencsefőzelék tejmentesen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/5a/N4/lencsefozelek-tejmentesen.jpeg?w=1200&h=1200&s=47416b706e5ff60e47559988ffae07e5",
+"category": "lencsefőzelék",
+"minutes": 60,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/pavlova-vegan",
+"title": "Vegán trópusi pavlova",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Y5/NC/pavlova-vegan.jpg?w=1200&h=1200&s=899eb705fb6a8dedde89b32f7a1fde7f",
+"category": "habcsóktorta",
+"minutes": 150,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/mindenmentes-tokmaglisztes-vekni",
+"title": "Mindenmentes tökmaglisztes vekni",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Aw/iu/mindenmentes-tokmaglisztes-vekni.jpeg?w=1200&h=1200&s=936ce5ad36b3f05b463dc1274f7e2640",
+"category": "gluténmentes kenyér",
+"minutes": 95,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/shakshuka-lecso-kozel-kelet",
+"title": "Shakshuka gyorsan és egyszerűen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/eL/r2/shakshuka-lecso-kozel-kelet.jpg?w=1200&h=1200&s=7a980ba10b3877a642d3827b28be6ffa",
+"category": "lecsó",
+"minutes": 45,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/toltott-paprika-egyszeru",
+"title": "Töltött paprika egyszerűen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/qt/qX/toltott-paprika-egyszeru.jpg?w=1200&h=1200&s=0abfd8946e22edd6e7dbeed3d3112754",
+"category": "töltött paprika",
+"minutes": 90,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/zoldbabfozelek-vegan-mindenmentes-fancsikai-eszter",
+"title": "Vegán zöldbabfőzelék, ahogy Fancsikai Eszter készíti",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/lA/9d/zoldbabfozelek-vegan-mindenmentes-fancsikai-eszter.jpg?w=1200&h=1200&s=06b1cfd1e5e2ce496a3d12f9e13a5af2",
+"category": "zöldbabfőzelék",
+"minutes": 55,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/egyszeru-vegan-kokuszgolyo",
+"title": "Egyszerű vegán kókuszgolyó",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/aZ/FY/egyszeru-vegan-kokuszgolyo.jpg?w=1200&h=1200&s=0de9aa5949008249380fead7a8974719",
+"category": "kókuszgolyó",
+"minutes": 15,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/joghurttorta-bogyos-gyumolcsok-zselatin-cukormentes",
+"title": "Cukormentes joghurttorta bogyós gyümölcsökkel",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/cF/uY/joghurttorta-bogyos-gyumolcsok-zselatin-cukormentes.jpeg?w=1200&h=1200&s=8cdb1f27a4b56953fa15dcc9c48e70a0",
+"category": "joghurttorta",
+"minutes": 20,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/alma-morzsasuti",
+"title": "Almás morzsasüti",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/eE/SV/alma-morzsasuti.jpg?w=1200&h=1200&s=0d3b8c57c35ef269e7039f9fcad353b4",
+"category": "morzsás süti",
+"minutes": 50,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/mezes-dios-grillezett-lilahagyma-zsalyaval",
+"title": "Grillezett lilahagyma zsályás-mézes dióöntettel",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/7e/ii/mezes-dios-grillezett-lilahagyma-zsalyaval.jpg?w=1200&h=1200&s=6766e5525fa62123f3649f3aa1eadf00",
+"category": "töltött hagyma",
+"minutes": 40,
+"gf": true,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/glutenmentes-lasagne",
+"title": "Gluténmentes lasagne",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/eU/5r/glutenmentes-lasagne.jpg?w=1200&h=1200&s=69f30fa49c3d8a23204d9ecd52a713c3",
+"category": "lasagne",
+"minutes": 70,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-turogomboc-koles-tejmentes-recept",
+"title": "Egyszerű vegán túrógombóc kölesből",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/aH/Nk/vegan-turogomboc-koles-tejmentes-recept.jpg?w=1200&h=1200&s=7034ae3631147ae318c9dec9f75747a4",
+"category": "túrógombóc",
+"minutes": 55,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/meatloaf",
+"title": "Meatloaf, az amerikai egyben sült fasírt",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/2B/WN/meatloaf.jpeg?w=1200&h=1200&s=0582c2d823f6236857b4f22047a72fea",
+"category": "fasírt",
+"minutes": 70,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/gyomberes-csirkeleves-megfazas-ellen",
+"title": "Melengető gyömbéres csirkeleves megfázás ellen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Fl/qm/gyomberes-csirkeleves-megfazas-ellen.jpg?w=1200&h=1200&s=0c1d1f03cc7da9134275ed5f8a73bab0",
+"category": "húsleves",
+"minutes": 100,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/mango-lassi-india-joghurtital",
+"title": "Mangó lassi, az indiai joghurtital",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Sy/p2/mango-lassi-india-joghurtital.jpg?w=1200&h=1200&s=a1ccbfcf32d800427de0534d097d8e79",
+"category": "turmix",
+"minutes": 10,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/tavce-gravce-macedon-babragu",
+"title": "Tavče gravče, a macedón babragu",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/WW/1z/tavce-gravce-macedon-babragu.jpg?w=1200&h=1200&s=9591a0884334ec4eaaf7724b4fb9f5ab",
+"category": "babfőzelék",
+"minutes": 195,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/paradicsom-kaposzta",
+"title": "Paradicsomos káposzta egyszerűen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/5g/Th/paradicsom-kaposzta.jpg?w=1200&h=1200&s=088823d13c31588fb5d3a61dd62c4c35",
+"category": "paradicsomos káposzta",
+"minutes": 50,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/sushi-egyszeruen",
+"title": "Sushi egyszerűen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/iY/xw/sushi-egyszeruen.jpeg?w=1200&h=1200&s=604f19256c104106156645c606d8f13e",
+"category": "sushi",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/florentine-taller-keksz",
+"title": "Florentine",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/FB/Na/florentine-taller-keksz.jpg?w=1200&h=1200&s=1ffa2b73277136dc48e11cab5e0b581d",
+"category": "édes tallérok",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/falafel-az-arab-csicserigolyo",
+"title": "Falafel, az arab csicserigolyó",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Nr/l0/falafel-az-arab-csicserigolyo.jpg?w=1200&h=1200&s=d87519d03027151d7eabfa7d252cf741",
+"category": "falafel",
+"minutes": 60,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-toltott-burgonya-fancsikai-eszter",
+"title": "Vegán töltött burgonya, ahogy Fancsikai Eszter készíti",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/AQ/FV/vegan-toltott-burgonya-fancsikai-eszter.jpg?w=1200&h=1200&s=a1de9001f03043be4c2affe7b0a966ab",
+"category": "töltött burgonya",
+"minutes": 35,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/csokifeszek",
+"title": "Csokifészek",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Sq/OQ/csokifeszek.jpeg?w=1200&h=1200&s=8a18c531b628484fca27706a1c21d3e8",
+"category": "sütihalmok",
+"minutes": 20,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/tokeletes-burgonyapure",
+"title": "Tökéletes burgonyapüré",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Fe/wY/tokeletes-burgonyapure.jpg?w=1200&h=1200&s=a777d41bdeaaccb75304d3c83d9da774",
+"category": "krumpliköret",
+"minutes": 30,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/karaj-kakukkfu-mustar-martas",
+"title": "Szaftos karaj krémes dijoni mustármártással és kakukkfűvel",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/wU/Vx/karaj-kakukkfu-mustar-martas.jpg?w=1200&h=1200&s=1951ac59fbbf291a37b46a2decbad8c7",
+"category": "sült karaj",
+"minutes": 35,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/sashimi-az-autentikus-japan-konyha-nyershal-lazac-tonhal-szojaszosz-wasabi",
+"title": "Sashimi - a japán konyha letisztult mesterműve",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Nj/h1/sashimi-az-autentikus-japan-konyha-nyershal-lazac-tonhal-szojaszosz-wasabi.jpg?w=1200&h=1200&s=4bcc55b224761c109f1e241eed8c6add",
+"category": "halas különlegességek",
+"minutes": 20,
+"gf": true,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/arepa-venezuela-tojas-csirke",
+"title": "Autentikus venezuelai arepa, ahogy Armando Mundaraín készíti",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Zf/p7/arepa-venezuela-tojas-csirke.jpg?w=1200&h=1200&s=c85f5fdb9a7f0babea427dcf80882152",
+"category": "szendvicskülönlegességek",
+"minutes": 95,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/malna-csoki-kokuszcsok",
+"title": "Málnás-csokis kókuszcsók",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/rp/cH/malna-csoki-kokuszcsok.jpg?w=1200&h=1200&s=87ef15f2c7c4a2af13b66f0c023e4bf4",
+"category": "kókuszcsók",
+"minutes": 35,
+"gf": true,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/soskamousse-citromos-kremmel",
+"title": "Sóskamousse citromos krémmel",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Ip/AR/soskamousse-citromos-kremmel.jpeg?w=1200&h=1200&s=6989ca889d0688f3718cf074c64d4cbf",
+"category": "mousse",
+"minutes": 34,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/chowder-ir-halleves-hal-zoldseg-tejszin-ragu",
+"title": "Chowder, az ír halleves",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/EW/WI/chowder-ir-halleves-hal-zoldseg-tejszin-ragu.jpg?w=1200&h=1200&s=2d07b01ff246c15f68c5ab6e8771a0e4",
+"category": "halleves",
+"minutes": 45,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/hagymas-tort-krumpli",
+"title": "Hagymás tört krumpli",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/QC/L5/hagymas-tort-krumpli.jpeg?w=1200&h=1200&s=e596453cd7d5b9eedd1797c5e5bedfc6",
+"category": "krumpliköret",
+"minutes": 45,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/egyszeru-rizskoch",
+"title": "Egyszerű rizskoch",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/7f/yF/egyszeru-rizskoch.jpg?w=1200&h=1200&s=146ba63945e1662cc07c42b81ca9f96e",
+"category": "rizsfelfújt",
+"minutes": 65,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/chili-vega-sutotok-bab-nachos-jalapeno",
+"title": "Sütőtökös chili sin carne és házi nachos",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/gS/aV/chili-vega-sutotok-bab-nachos-jalapeno.jpg?w=1200&h=1200&s=4009a7936d0a377a0e3e551bfba5854b",
+"category": "chilis bab",
+"minutes": 100,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/glutenmentes-kovaszos-uborka",
+"title": "Gluténmentes kovászos uborka",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/ik/b7/glutenmentes-kovaszos-uborka.jpg?w=1200&h=1200&s=c5a61de59d5297373fcc3da256ad310f",
+"category": "kovászos uborka",
+"minutes": 15,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/spenotos-csicseriborso-ragu-marokkoi-fuszerekkel-ras-el-hanout",
+"title": "Spenótos csicseriborsó-ragu marokkói fűszerekkel",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/65/8A/spenotos-csicseriborso-ragu-marokkoi-fuszerekkel-ras-el-hanout.jpg?w=1200&h=1200&s=21625e3c06ffe15e85394ac93db6003a",
+"category": "zöldséges egytálétel",
+"minutes": 35,
+"gf": true,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/glutenmentes-turo-sajt-pogacsa",
+"title": "Gluténmentes túrós pogácsa",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/jt/oU/glutenmentes-turo-sajt-pogacsa.jpg?w=1200&h=1200&s=0e690693e16d8005f2211ce56f2fefe6",
+"category": "reform pogácsa",
+"minutes": 45,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/gyors-sult-banan",
+"title": "Ropogós sült banán villámgyorsan",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Vk/zV/gyors-sult-banan.jpg?w=1200&h=1200&s=0a4082b6de2629aa91c7cc1623983498",
+"category": "sült gyümölcs",
+"minutes": 10,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/mennyei-tepertokrem",
+"title": "Mennyei tepertőkrém",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/cR/xQ/mennyei-tepertokrem.jpeg?w=1200&h=1200&s=76991b3565f57c3148244ac86b19b9dd",
+"category": "tepertőkrém",
+"minutes": 5,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/szuperegyszeru-karfiolrizs",
+"title": "Szuperegyszerű karfiolrizs",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/WK/op/szuperegyszeru-karfiolrizs.jpeg?w=1200&h=1200&s=d6e9ac7e7b9febd1a5be2c99b4e706a5",
+"category": "zöldségköret",
+"minutes": 20,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/ketchup-hazi-paradicsom",
+"title": "Házi ketchup egyszerűen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/PJ/aN/ketchup-hazi-paradicsom.jpg?w=1200&h=1200&s=8ba53d0cccd36a65529636330334bda2",
+"category": "paradicsomszósz",
+"minutes": 220,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/voroslencsezsemle",
+"title": "Vöröslencsezsemle",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/FJ/jl/voroslencsezsemle.jpg?w=1200&h=1200&s=288be0c6f3f2c2dfe675a70feb0b6dbd",
+"category": "zsemle",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/kimbap-koreai-rizstekercs",
+"title": "Kimbap (Gimbap) - koreai rizstekercs",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Pp/LM/kimbap-koreai-rizstekercs.jpg?w=1200&h=1200&s=5a66b82698c5bd480204d6152cca6364",
+"category": "sushi",
+"minutes": 15,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-toltott-kaposzta-besamel-martassal",
+"title": "Vegán töltött káposzta besamel mártással",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/0V/Yv/vegan-toltott-kaposzta-besamel-martassal.jpeg?w=1200&h=1200&s=4fe02c62ed71fd46f7ff4d74396ec961",
+"category": "töltött káposzta",
+"minutes": 70,
+"gf": true,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/hazi-rizstej",
+"title": "Házi rizstej",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Te/hk/hazi-rizstej.jpeg?w=1200&h=1200&s=90e4d87de316185c118f1cf7ee3bd74c",
+"category": "tejek",
+"minutes": 5,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/fahejas-tejbegriz-rizsdarabol",
+"title": "Fahéjas tejbegríz rizsdarából",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/0T/w8/fahejas-tejbegriz-rizsdarabol.jpeg?w=1200&h=1200&s=cc15c5871a383221f9d8066c5032132a",
+"category": "Tejbegríz",
+"minutes": 15,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/cornflakes-szelet",
+"title": "Étcsokis cornflakes-szelet",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/UO/ln/cornflakes-szelet.jpg?w=1200&h=1200&s=843975c36e46abc342927b657d1314c9",
+"category": "fantáziasütik",
+"minutes": 20,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/villamgyors-mogyorovajas-zabszelet",
+"title": "Villámgyors mogyoróvajas zabszelet",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/dj/4p/villamgyors-mogyorovajas-zabszelet.jpeg?w=1200&h=1200&s=a9824aae68a96b224dd80416d406fca9",
+"category": "reform süti",
+"minutes": 90,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/egeszseges-gyors-banankenyer",
+"title": "Egészséges és gyors banánkenyér",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/AV/Ab/egeszseges-gyors-banankenyer.jpeg?w=1200&h=1200&s=aa74da65d52ca2ef0fb18fcc98758dab",
+"category": "gyümölcskenyér",
+"minutes": 60,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/glutenmentes-reszelt-turos",
+"title": "Gluténmentes reszelt túrós",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/mU/hA/glutenmentes-reszelt-turos.jpeg?w=1200&h=1200&s=1a3b01797b545f2aa4927703e2d928ea",
+"category": "túrós sütemény",
+"minutes": 80,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/sult-zabkasa-gyumolcsokkel",
+"title": "Sült zabkása gyümölcsökkel",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/nJ/k0/sult-zabkasa-gyumolcsokkel.jpeg?w=1200&h=1200&s=a9fa0537f30c99dedae330afc4900412",
+"category": "diós süti",
+"minutes": 50,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/nutellas-brownie-ahogy-cook-kesziti",
+"title": "Nutellás brownie ahogy Cook készíti",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/wV/ry/nutellas-brownie-ahogy-cook-kesziti.jpeg?w=1200&h=1200&s=4efddf9d356ceb55cdcddca0e38c31f0",
+"category": "brownie",
+"minutes": 36,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/zoldseges-edesburgonya-pure",
+"title": "Zöldséges édesburgonya-püré",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/sP/QI/zoldseges-edesburgonya-pure.jpeg?w=1200&h=1200&s=3c8b755efae23171430958fa877b0088",
+"category": "zöldségköret",
+"minutes": 30,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/fuszeres-nurnbergi-mezeskalacs",
+"title": "Fűszeres nürnbergi mézeskalács",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/pl/2I/fuszeres-nurnbergi-mezeskalacs.jpeg?w=1200&h=1200&s=b6fc8ac57f84ee847c3eac545a6b29d9",
+"category": "mézeskalács",
+"minutes": 60,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/amerikai-zabpalacsinta",
+"title": "Amerikai zabpalacsinta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Qe/jn/amerikai-zabpalacsinta.jpeg?w=1200&h=1200&s=931e8326a0dcb6641e27014d95fad534",
+"category": "reform palacsinta",
+"minutes": 30,
+"gf": true,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-sult-zabkasa-afonya-banan",
+"title": "Banános-áfonyás sült zabkása",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Gw/Xq/vegan-sult-zabkasa-afonya-banan.jpeg?w=1200&h=1200&s=96f5e8a902f8c0fb6a8eb13581f9a567",
+"category": "reform süti",
+"minutes": 25,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/almas-pite-rizsliszttel",
+"title": "Almás pite rizsliszttel",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Y5/Is/almas-pite-rizsliszttel.jpg?w=1200&h=1200&s=494c8ce3b8e1174cd399028ff1360ba9",
+"category": "almás pite",
+"minutes": 60,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/mikulas-napi-banankenyer",
+"title": "Mikulás-napi banánkenyér",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/AV/Cj/mikulas-napi-banankenyer.jpeg?w=1200&h=1200&s=baa2b06accb1021337af142d06b090fb",
+"category": "gyümölcskenyér",
+"minutes": 70,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/amerikai-csokis-suti-lisztmentesen",
+"title": "Amerikai csokis süti lisztmentesen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/LF/yY/amerikai-csokis-suti-lisztmentesen.jpeg?w=1200&h=1200&s=20a7d287f3aa15a76b3ccea2d81138c7",
+"category": "csokis süti",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/laktoz-cukor-glutenmentes-malnamousse-torta",
+"title": "Laktóz-, cukor- és gluténmentes málnamousse-torta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/N9/a6/laktoz-cukor-glutenmentes-malnamousse-torta.jpeg?w=1200&h=1200&s=d5a4eea12c1e67e1a98c9cb7813b1fd5",
+"category": "gyümölcstorta",
+"minutes": 100,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/kokuszpalacsinta",
+"title": "Kókuszpalacsinta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/EA/f1/kokuszpalacsinta.jpeg?w=1200&h=1200&s=96bdac20d0b7b1f7b6d80df949bbb3ae",
+"category": "amerikai palacsinta",
+"minutes": 20,
+"gf": true,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/ropogos-hazi-muzli",
+"title": "Ropogós házi müzli",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/yB/AE/ropogos-hazi-muzli.jpeg?w=1200&h=1200&s=75da6cd46c6fcf0027c6d9dbe0f04e39",
+"category": "müzliszelet",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/kokuszcsok",
+"title": "Kókuszcsók",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/SE/5e/kokuszcsok.jpeg?w=1200&h=1200&s=ba5b6c15dd3fcb7d47d64c026815f9c3",
+"category": "kókuszcsók",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/tizperces-guacamole",
+"title": "Tízperces guacamole",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Eq/jV/tizperces-guacamole.jpeg?w=1200&h=1200&s=3d0fc5a7de9bc5090519bd839b5e5402",
+"category": "avokádókrém",
+"minutes": 10,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/izlandi-kokuszcseppek",
+"title": "Izlandi kókuszcseppek",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Qk/43/izlandi-kokuszcseppek.jpeg?w=1200&h=1200&s=b0b1fe094821f8726f6264c126f38e64",
+"category": "kókuszcsók",
+"minutes": 30,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/csirkeporkolt-rizslisztes-nokedlivel",
+"title": "Csirkepörkölt rizslisztes nokedlivel",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/jG/XJ/csirkeporkolt-rizslisztes-nokedlivel.jpg?w=1200&h=1200&s=80f059deaad23dadd8bda986dddfbb7f",
+"category": "csirkepörkölt",
+"minutes": 70,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-snickers-szelet-steiner-kristoftol",
+"title": "Vegán Snickers szelet Steiner Kristóftól",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/nB/k1/vegan-snickers-szelet-steiner-kristoftol.jpeg?w=1200&h=1200&s=4af8e19262c97e50670405fc42dfd794",
+"category": "müzliszelet",
+"minutes": 20,
+"gf": true,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/pao-queijo-brazil-sajtos-pogacsa",
+"title": "Pao de queijo - brazil sajtos pogácsa",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/CO/xW/pao-queijo-brazil-sajtos-pogacsa.jpeg?w=1200&h=1200&s=aa7f4341186288d3e09c5bed560a58da",
+"category": "sajtos golyó",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/farinata-olasz-csicserilepeny",
+"title": "Olasz csicserilepény – farinata di ceci",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/1m/BS/farinata-olasz-csicserilepeny.jpeg?w=1200&h=1200&s=d4710cb2cd718ea20147dbfe38829332",
+"category": "lepénykenyér",
+"minutes": 35,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/mentes-turogomboc",
+"title": "Mentes túrógombóc",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/b7/rj/mentes-turogomboc.jpg?w=1200&h=1200&s=29074c8587794aa3690a18f97a3aadcb",
+"category": "túrógombóc",
+"minutes": 30,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/hazi-kukorica-tortilla",
+"title": "Házi kukorica-tortilla",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Hk/ht/hazi-kukorica-tortilla.jpeg?w=1200&h=1200&s=8acfcb0c0feb23299fbc33f55d7ac9ec",
+"category": "tortilla",
+"minutes": 60,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/cukormentes-sajttorta",
+"title": "Cukormentes sajttorta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/nJ/5F/cukormentes-sajttorta.jpg?w=1200&h=1200&s=5cbe6a82fc81df64ed5b94870faa310c",
+"category": "sajttorta",
+"minutes": 30,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-brownie",
+"title": "Vegán brownie",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/ve/ot/vegan-brownie.jpeg?w=1200&h=1200&s=fd2147f3fb7efafdf8db0f12442afdff",
+"category": "brownie",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/lisztmentes-citromos-makos-suti",
+"title": "Lisztmentes citromos-mákos süti",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Y5/pc/lisztmentes-citromos-makos-suti.jpg?w=1200&h=1200&s=5a68fb89b15819b514bf905f2c2ab12b",
+"category": "kevert sütemény",
+"minutes": 45,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/formabonto-turo-rudi",
+"title": "Formabontó túró rudi",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/UR/kJ/formabonto-turo-rudi.jpeg?w=1200&h=1200&s=6479453d489435c0ebe57df1a49cf8b0",
+"category": "túró rudi",
+"minutes": 35,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/zabpelyhes-zoldborsofasirt",
+"title": "Zabpelyhes zöldborsófasírt",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Gu/mt/zabpelyhes-zoldborsofasirt.jpeg?w=1200&h=1200&s=e432b624db057d49275a5737f52c0c35",
+"category": "zöldségfasírt",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-es-glutenmentes-banankenyer",
+"title": "Vegán és gluténmentes banánkenyér",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/fM/4U/vegan-es-glutenmentes-banankenyer.jpeg?w=1200&h=1200&s=5a8e9ea8562b2cd1abfa514c609b8d1a",
+"category": "gyümölcskenyér",
+"minutes": 60,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/oreo-turotorta-karamellel",
+"title": "Oreo túrótorta karamellel",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/R3/aF/oreo-turotorta-karamellel.jpeg?w=1200&h=1200&s=2c22ed037161e4dd08a46f9075630f32",
+"category": "oreos túrótorta",
+"minutes": 35,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/pavlova-mezes-fuszeres-karamellizalt-almaval",
+"title": "Pavlova mézes-fűszeres karamellizált almával",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/j5/di/pavlova-mezes-fuszeres-karamellizalt-almaval.jpeg?w=1200&h=1200&s=06bfffabbb36343d2b3cb9d78e93cb0f",
+"category": "habcsóktorta",
+"minutes": 115,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/glutenmentes-afonyas-muffin",
+"title": "Gluténmentes áfonyás muffin",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/gg/bA/glutenmentes-afonyas-muffin.jpeg?w=1200&h=1200&s=17dda5b560883a12889b47b8836024cc",
+"category": "áfonyás muffin",
+"minutes": 30,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/cukor-glutenmentes-csokis-brownie-cukkinibol",
+"title": "Cukor- és gluténmentes csokis brownie cukkiniből",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/SQ/1L/cukor-glutenmentes-csokis-brownie-cukkinibol.jpeg?w=1200&h=1200&s=57d1b733e23ae301784e6a9f1e15d775",
+"category": "reform süti",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/kepviselofank-glutenmentesen",
+"title": "Képviselőfánk gluténmentesen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/nn/qp/kepviselofank-glutenmentesen.jpeg?w=1200&h=1200&s=770608b90ed05343dbd36e842a072f15",
+"category": "képviselőfánk",
+"minutes": 100,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/vilagbajnok-kokuszkenyer",
+"title": "Világbajnok kókuszkenyér",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/iC/Jp/vilagbajnok-kokuszkenyer.jpeg?w=1200&h=1200&s=be1fd7833b8c197d5fb25a9d55021b95",
+"category": "gyümölcskenyér",
+"minutes": 50,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/kukoricas-kenyer-szisszi-konyhajabol",
+"title": "Kukoricás kenyér Szisszi konyhájából",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/L4/UZ/kukoricas-kenyer-szisszi-konyhajabol.jpeg?w=1200&h=1200&s=05e52bcc97eb990f80428bfd85db6a87",
+"category": "kukoricás kenyér",
+"minutes": 50,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/gombapastetom-gombakrem-venusz-mcmenemy-mark",
+"title": "Mindenmentes gombapástétom, ahogy  McMenemy Márk készíti",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/2H/hv/gombapastetom-gombakrem-venusz-mcmenemy-mark.jpg?w=1200&h=1200&s=9f4a368aa0043be978f2ef30f74ebcc8",
+"category": "zöldségpástétom",
+"minutes": 35,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/olasz-karfiolkremleves-prosciutto-crudo-sonka-parmezan",
+"title": "Olasz karfiolkrémleves ropogós prosciutto crudo sonkával és parmezán popcornnal",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/n2/ZN/olasz-karfiolkremleves-prosciutto-crudo-sonka-parmezan.jpg?w=1200&h=1200&s=241b76996f18ae70c8b19cc7bd94b9b0",
+"category": "krémleves",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/balaton-bowl",
+"title": "Balatoni bowl",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/uu/2C/balaton-bowl.jpg?w=1200&h=1200&s=6d4c26da21e40541481995478aa1dc33",
+"category": "grillezett hal",
+"minutes": 125,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/avokados-kakaos-tekercs-tej-lisztmentesen",
+"title": "Avokádós-kakaós tekercs tej- és lisztmentesen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/EH/Mn/avokados-kakaos-tekercs-tej-lisztmentesen.jpeg?w=1200&h=1200&s=76f1003bfe7f0e5943888bd88d6d060a",
+"category": "piskótatekercs",
+"minutes": 25,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/rizslisztes-citromos-piskota",
+"title": "Rizslisztes citromos piskóta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/bI/SX/rizslisztes-citromos-piskota.jpeg?w=1200&h=1200&s=341f3cf1fa34a8ab9fb7b0f3c13c251c",
+"category": "piskóta",
+"minutes": 35,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/brownie-sutes-nelkul",
+"title": "Brownie sütés nélkül",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/jD/Ud/brownie-sutes-nelkul.jpeg?w=1200&h=1200&s=f42e0b5d292a7eb5512ea0bd43a6bf08",
+"category": "brownie",
+"minutes": 20,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/narancsalom-cukor-es-glutenmentesen",
+"title": "Narancsálom cukor- és gluténmentesen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/ey/Rf/narancsalom-cukor-es-glutenmentesen.jpeg?w=1200&h=1200&s=f437455e2d660c6a2527043cf7afeba3",
+"category": "narancstorta",
+"minutes": 65,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/pizzateszta-csicseriborsolisztbol-glutenmentesen",
+"title": "Pizzatészta csicseriborsólisztből gluténmentesen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/x0/0m/pizzateszta-csicseriborsolisztbol-glutenmentesen.jpeg?w=1200&h=1200&s=1eacc35764af44444eb3f9b451e7ab84",
+"category": "pizzakülönlegességek",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/lisztmentes-almatorta",
+"title": "Lisztmentes almatorta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/ae/23/lisztmentes-almatorta.jpeg?w=1200&h=1200&s=eb386a31193bc49887ff9f1fdfc6b2a6",
+"category": "almatorta",
+"minutes": 65,
+"gf": true,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/croissant-rizslapbol",
+"title": "Croissant rizslapból",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Wd/Ls/croissant-rizslapbol.jpg?w=1200&h=1200&s=8d3cffa0df1e6138fbbb11a795c2908c",
+"category": "croissant",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/mindenmentes-sult-zabkasa",
+"title": "Egyedényes, mindenmentes sült zabkása",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/NS/kh/mindenmentes-sult-zabkasa.jpeg?w=1200&h=1200&s=e6134d62b94b4ed4c4ce9005c1f51070",
+"category": "reform süti",
+"minutes": 25,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/rakott-krumpli-egysztaretel-sipos-orsi",
+"title": "Rakott krumpli lecsósan, ahogy Sipos Orsi készíti",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/uI/gT/rakott-krumpli-egysztaretel-sipos-orsi.jpg?w=1200&h=1200&s=9f05d93698c196dd5db6f62ff8ece7b6",
+"category": "rakott krumpli",
+"minutes": 80,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/ceklas-vegan-fasirt",
+"title": "Céklás vegán fasírt",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/NE/Y4/ceklas-vegan-fasirt.jpeg?w=1200&h=1200&s=5cc6a26c360daf860112f919e62c10a6",
+"category": "zöldségfasírt",
+"minutes": 50,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/bogres-meggyes-kolespehellyel",
+"title": "Bögrés meggyes kölespehellyel",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/1Z/7J/bogres-meggyes-kolespehellyel.jpeg?w=1200&h=1200&s=007be3a39b7a01ea270d8ac60767b41a",
+"category": "bögrés süti",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-habcsok",
+"title": "Vegán habcsók",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/1k/M9/vegan-habcsok.jpeg?w=1200&h=1200&s=8149e9e1f9476fab156782c33f27fd2d",
+"category": "habcsók",
+"minutes": 120,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/sult-muzliszelet",
+"title": "Sült müzliszelet",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Sj/ID/sult-muzliszelet.jpeg?w=1200&h=1200&s=b55d340eec4e2077b0d8b9e517e34da4",
+"category": "müzliszelet",
+"minutes": 30,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/taco-voroslencsetortillaban",
+"title": "Taco vöröslencse-tortillában",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/l1/9I/taco-voroslencsetortillaban.jpeg?w=1200&h=1200&s=f091f9b88edafd216ff9874f8a736598",
+"category": "tortilla",
+"minutes": 25,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-bounty-torta",
+"title": "Vegán bounty torta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/RH/HV/vegan-bounty-torta.jpg?w=1200&h=1200&s=17f66ddd82512d7d5ac8416c294dfd39",
+"category": "kókuszos torta",
+"minutes": 50,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/epres-kesusajttorta",
+"title": "Epres kesusajttorta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/2F/dD/epres-kesusajttorta.jpg?w=1200&h=1200&s=7be30f042690d8b0f825798b58d0b864",
+"category": "gyümölcsös süti",
+"minutes": 185,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/afonyas-turos-sutes-nelkuli-desszert-cukormentesen",
+"title": "Áfonyás-túrós sütés nélküli desszert cukormentesen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/M6/Ty/afonyas-turos-sutes-nelkuli-desszert-cukormentesen.jpeg?w=1200&h=1200&s=2a42317ec55ced196cfb12cb5fb22034",
+"category": "gyümölcsös süti",
+"minutes": 10,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-gyumolcstorta",
+"title": "Vegán gyümölcstorta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/TJ/n4/vegan-gyumolcstorta.jpeg?w=1200&h=1200&s=cac0b95e4bd499fc7ba351f1356ecb7f",
+"category": "gyümölcstorta",
+"minutes": 40,
+"gf": true,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/gesztenyes-csokitorta-glutenmentes",
+"title": "Gesztenyés csokitorta – gluténmentes",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/99/Nw/gesztenyes-csokitorta-glutenmentes.jpg?w=1200&h=1200&s=93080b8c34aa5541235e70f167510c4a",
+"category": "csokitorta",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/glutenmentes-lencsezsemle",
+"title": "Gluténmentes lencsezsemle",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/5G/zS/glutenmentes-lencsezsemle.jpg?w=1200&h=1200&s=9a708bc5472ab88096568f375201cab0",
+"category": "zsemle",
+"minutes": 70,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/glutenmentes-edesburgonya-gnocchi",
+"title": "Gluténmentes édesburgonya gnocchi",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/vS/wQ/glutenmentes-edesburgonya-gnocchi.jpeg?w=1200&h=1200&s=5bb4d6134bea39efe5343827416d5f13",
+"category": "gnocchi",
+"minutes": 115,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/granola-hazilag",
+"title": "Granola házilag",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/rv/1f/granola-hazilag.jpeg?w=1200&h=1200&s=0aafe122c1f750f13fe3c7302fbc2a20",
+"category": "müzliszelet",
+"minutes": 50,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/brokkolipizza",
+"title": "Brokkolipizza",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/IM/jC/brokkolipizza.jpeg?w=1200&h=1200&s=99f487fc218372a4a4ba98352a3fb244",
+"category": "zöldséges pizza",
+"minutes": 60,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/csoki-keksz-glutenmentes-laktozmentes",
+"title": "Glutén- és laktózmentes csokidarabkás keksz",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/uq/M5/csoki-keksz-glutenmentes-laktozmentes.jpeg?w=1200&h=1200&s=963bb9a43bf02c80e3150b0c90f3283e",
+"category": "csokis keksz",
+"minutes": 25,
+"gf": true,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/ribizli-zabmuffin-cukormentes-glutenmentes",
+"title": "Ribizlis zabmuffin cukor- és gluténmentesen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Pd/J6/ribizli-zabmuffin-cukormentes-glutenmentes.jpeg?w=1200&h=1200&s=461c45668703f970243cdc1e75a05edf",
+"category": "reform muffin",
+"minutes": 25,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/csicseris-palacsintak-zoldseges-turokremmel",
+"title": "Csicseris palacsinták zöldséges túrókrémmel",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/vb/8L/csicseris-palacsintak-zoldseges-turokremmel.jpeg?w=1200&h=1200&s=b292db82f4005dbd0bf37cc705ccd815",
+"category": "sós palacsinta",
+"minutes": 30,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/gluten-es-laktozmentes-fanta-torta",
+"title": "Glutén- és laktózmentes Fanta torta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/qW/WM/gluten-es-laktozmentes-fanta-torta.jpeg?w=1200&h=1200&s=f94592a15cb3b6fa811fa641d90200bc",
+"category": "Fantás túrótorta",
+"minutes": 53,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/rizskoch-vegan-tojasmentes-tejmentes-recept",
+"title": "Rizskoch tej- és tojásmentesen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Qk/83/rizskoch-vegan-tojasmentes-tejmentes-recept.jpg?w=1200&h=1200&s=2e3df215cd9896ef697298370000a9fa",
+"category": "rizsfelfújt",
+"minutes": 105,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/parasztreggeli-dacota-konyhajabol",
+"title": "Parasztreggeli Dacota konyhájából",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/87/AZ/parasztreggeli-dacota-konyhajabol.jpeg?w=1200&h=1200&s=aba2f0ff0dc65225713befa8716898cf",
+"category": "Egytálételek reggelire",
+"minutes": 30,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/sokmagvas-energiakenyer",
+"title": "Sokmagvas energiakenyér",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/d2/4V/sokmagvas-energiakenyer.jpeg?w=1200&h=1200&s=bbd36d1b89c06da01c9beec4886b4f62",
+"category": "gluténmentes kenyér",
+"minutes": 75,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/kesudiokremes-paleo-szelet",
+"title": "Kesudiókrémes paleo szelet",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Rz/QH/kesudiokremes-paleo-szelet.jpeg?w=1200&h=1200&s=72a34b26e97c652eb6c7b8459f245abc",
+"category": "reform süti",
+"minutes": 30,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/erdeigyumolcsos-gofri-laktoz-gluten-nelkul",
+"title": "Erdeigyümölcsös gofri laktóz és glutén nélkül",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/v3/uA/erdeigyumolcsos-gofri-laktoz-gluten-nelkul.jpeg?w=1200&h=1200&s=65761ec220d1a4a8706583b88b52043b",
+"category": "édes gofri",
+"minutes": 35,
+"gf": true,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-cukkinilepeny",
+"title": "Vegán cukkinilepény",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/ez/mR/vegan-cukkinilepeny.jpeg?w=1200&h=1200&s=6c6af13a552bdbf76a700a5c75bdc470",
+"category": "zöldségfasírt",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/kokuszos-macaroon",
+"title": "Kókuszos macaroon",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/XY/3J/kokuszos-macaroon.jpeg?w=1200&h=1200&s=331ded7f95b0e41890b8a5e39c87f961",
+"category": "kókuszcsók",
+"minutes": 35,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/glutenmentes-puncstorta",
+"title": "Gluténmentes puncstorta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/wc/U5/glutenmentes-puncstorta.jpeg?w=1200&h=1200&s=14f2538cf3c37f0964ff53f8b0e3c845",
+"category": "puncstorta",
+"minutes": 60,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/burgonyamorzsas-rantott-hus",
+"title": "Burgonyamorzsás rántott hús",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/yT/4K/burgonyamorzsas-rantott-hus.jpg?w=1200&h=1200&s=48184545194622eeb13bc60b5f499968",
+"category": "rántott hús",
+"minutes": 90,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/glutenmentes-malnas-brownie",
+"title": "Gluténmentes málnás brownie",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/5M/tM/glutenmentes-malnas-brownie.jpeg?w=1200&h=1200&s=e7b3cbf7acf17788e345f5c95d6c764d",
+"category": "brownie",
+"minutes": 90,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/magyaros-karfiolpizza",
+"title": "Magyaros karfiolpizza",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/AI/S6/magyaros-karfiolpizza.jpeg?w=1200&h=1200&s=b641c370bf37fa1bc4471041e5204c90",
+"category": "pizzakülönlegességek",
+"minutes": 60,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/glutenmentes-avokadokremes-csokoladetorta",
+"title": "Gluténmentes avokádókrémes csokoládétorta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/dY/4H/glutenmentes-avokadokremes-csokoladetorta.jpeg?w=1200&h=1200&s=30a319427ee781c42e5ebf1344b77a65",
+"category": "csokitorta",
+"minutes": 60,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/csicseris-burgonyas-lepenykenyer",
+"title": "Csicseris-burgonyás lepénykenyér",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/tv/qe/csicseris-burgonyas-lepenykenyer.jpeg?w=1200&h=1200&s=73db575b11c7acc4c74467a10e6d774e",
+"category": "lepénykenyér",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/glutenmentes-sutoporos-fank",
+"title": "Gluténmentes sütőporos fánk",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/cY/NZ/glutenmentes-sutoporos-fank.jpeg?w=1200&h=1200&s=562c73f2cd484ecd3303b674d4f4a0d3",
+"category": "minifánk",
+"minutes": 50,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/babapiskota-rizslisztbol-glutenmentesen",
+"title": "Babapiskóta rizslisztből gluténmentesen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/b3/xY/babapiskota-rizslisztbol-glutenmentesen.jpeg?w=1200&h=1200&s=75dd981889ff1c9af22769e26e925e5e",
+"category": "cukros keksz",
+"minutes": 27,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/glutenmentes-csaszarmorzsa-gyors-fahejas-szilvalekvarral",
+"title": "Gluténmentes császármorzsa gyors, fahéjas szilvalekvárral",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/C4/YX/glutenmentes-csaszarmorzsa-gyors-fahejas-szilvalekvarral.jpeg?w=1200&h=1200&s=dbacbc29d42d6063b078a6f2af4adf97",
+"category": "császármorzsa",
+"minutes": 35,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/hazi-granola-mogyorovajjal",
+"title": "Házi granola mogyoróvajjal",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/N6/w3/hazi-granola-mogyorovajjal.jpg?w=1200&h=1200&s=4d48845d90048ba16b158e10b461e306",
+"category": "müzliszelet",
+"minutes": 50,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/glutenmentes-husveti-kalacs",
+"title": "Gluténmentes húsvéti kalács",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/71/xs/glutenmentes-husveti-kalacs.jpg?w=1200&h=1200&s=dd4fcda3ca8a039b3c582ad16c096712",
+"category": "kalács",
+"minutes": 60,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/glutenmentes-joghurtos-barackos-piskota",
+"title": "Gluténmentes joghurtos barackos piskóta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/69/OB/glutenmentes-joghurtos-barackos-piskota.jpeg?w=1200&h=1200&s=440d19e71c401a9ced2f636f4d5488f7",
+"category": "poharas sütemény",
+"minutes": 55,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/villamgyors-feherjepalacsinta-oczella-eszter",
+"title": "Villámgyors fehérjepalacsinta Oczella Esztertől",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/1G/50/villamgyors-feherjepalacsinta-oczella-eszter.jpg?w=1200&h=1200&s=23e44910a6181fd8f689ae37d8550dfa",
+"category": "reform palacsinta",
+"minutes": 15,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/gluten-es-laktozmentes-kakaos-csiga",
+"title": "Glutén- és laktózmentes kakaós csiga",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/03/7U/gluten-es-laktozmentes-kakaos-csiga.jpeg?w=1200&h=1200&s=2041dfd47eef90ae8d82b82f85da6759",
+"category": "kakaós csiga",
+"minutes": 50,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/csokis-suti-paleosan",
+"title": "Csokis süti paleósan",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/6k/wX/csokis-suti-paleosan.jpeg?w=1200&h=1200&s=ca866a082d4f7b47eb1012880ddacf57",
+"category": "reform süti",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/pina-colada-sutemeny",
+"title": "Piña colada sütemény",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/or/wa/pina-colada-sutemeny.jpeg?w=1200&h=1200&s=1426b771fc7b9124596febb6010bb4df",
+"category": "kókuszos süti",
+"minutes": 65,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/csokis-keksz-feher-babbol",
+"title": "Csokis keksz fehér babból",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/fs/4X/csokis-keksz-feher-babbol.jpeg?w=1200&h=1200&s=67c2221b974987423aa21b872d08d23e",
+"category": "csokis keksz",
+"minutes": 28,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/chia-magos-hazi-muzliszelet",
+"title": "Chia magos házi müzliszelet",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/kJ/eP/chia-magos-hazi-muzliszelet.jpeg?w=1200&h=1200&s=3c82b47652c4ae0b73160b26170bfd27",
+"category": "müzliszelet",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/ropogos-socca-fetakrem-sult-paradicsom",
+"title": "Socca fetakrémmel és sült paradicsommal",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/GV/RW/ropogos-socca-fetakrem-sult-paradicsom.jpg?w=1200&h=1200&s=310760ed8704120e443f85431fc2dbe5",
+"category": "különleges palacsinták",
+"minutes": 60,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/turos-makos-tekercs",
+"title": "Túrós-mákos tekercs",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Us/YU/turos-makos-tekercs.jpeg?w=1200&h=1200&s=b64bf349f47421781356db0ea569be22",
+"category": "mákos süti",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/meggyes-clafoutis-1",
+"title": "Meggyes clafoutis",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/kF/XE/meggyes-clafoutis-1.jpeg?w=1200&h=1200&s=e446fa894fa1edd92d75ab60991a43a2",
+"category": "clafoutis",
+"minutes": 50,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-granola",
+"title": "Vegán granola",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/mp/sk/vegan-granola.jpeg?w=1200&h=1200&s=7b9e3eb41a6dc5076df53b9ed9c6b78b",
+"category": "müzliszelet",
+"minutes": 20,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/malnas-csokolades-sult-zabkasa",
+"title": "Málnás-csokoládés sült zabkása",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Nl/Kt/malnas-csokolades-sult-zabkasa.jpeg?w=1200&h=1200&s=b3bc70c1e4d7dfff49699b32dbd3cd8f",
+"category": "reform süti",
+"minutes": 17,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/kokuszos-barackos-kifli",
+"title": "Kókuszos-barackos kifli",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/HU/eL/kokuszos-barackos-kifli.jpeg?w=1200&h=1200&s=9e1137a79736c9b6da81e6f7faf3c7a5",
+"category": "patkók",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/afonyas-turos-felfujttorta",
+"title": "Áfonyás-túrós felfújttorta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/jX/4g/afonyas-turos-felfujttorta.jpeg?w=1200&h=1200&s=93e3e88ad71e38c9fcfb7bf45b96807d",
+"category": "alkoholos túrótorta",
+"minutes": 65,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/nachos-guacamole-tortilla-snack-avokado-airfryer",
+"title": "Villámgyors nachos és guacamole",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/mM/1R/nachos-guacamole-tortilla-snack-avokado-airfryer.jpg?w=1200&h=1200&s=e6d7f66ec6318f741ef8956798b9e555",
+"category": "chips",
+"minutes": 20,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/mogyoros-linzerek-quinoaval",
+"title": "Mogyorós linzerek quinoával",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/bq/02/mogyoros-linzerek-quinoaval.jpeg?w=1200&h=1200&s=b98f5cbcb13a1cd21d1f4c379567e9d8",
+"category": "linzer",
+"minutes": 42,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/afonyas-sajttorta-cukorbetegeknek",
+"title": "Áfonyás sajttorta (cukorbetegeknek)",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Gz/Le/afonyas-sajttorta-cukorbetegeknek.jpeg?w=1200&h=1200&s=995839617cb570edbf38524801efbe3b",
+"category": "sajttorta",
+"minutes": 45,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/fehercsokis-epres-turogomboc-zabpehellyel",
+"title": "Fehércsokis-epres túrógombóc zabpehellyel",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Yu/NK/fehercsokis-epres-turogomboc-zabpehellyel.jpeg?w=1200&h=1200&s=1eae442808bdde143707031bbaa55f62",
+"category": "túrógombóc",
+"minutes": 30,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/hazi-muzliszelet-aszalt-barackkal-chia-maggal",
+"title": "Házi müzliszelet aszalt barackkal és chia maggal",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/tF/i5/hazi-muzliszelet-aszalt-barackkal-chia-maggal.jpeg?w=1200&h=1200&s=5bd2238256c9dc4c2892ef3d6cb5be09",
+"category": "müzliszelet",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/fuszeres-maniokataller",
+"title": "Fűszeres maniókatallér",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/c0/Ac/fuszeres-maniokataller.jpeg?w=1200&h=1200&s=12df7a02205de50be73877299d697124",
+"category": "tócsni",
+"minutes": 20,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/mogyoros-paszternakos-sutemeny",
+"title": "Mogyorós-paszternákos sütemény",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Ec/xl/mogyoros-paszternakos-sutemeny.jpeg?w=1200&h=1200&s=640c6f47689fb8a17997e6ac9964bd92",
+"category": "reform süti",
+"minutes": 55,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/paleo-dios-barna-kenyer",
+"title": "Paleo diós barna kenyér",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Qf/bs/paleo-dios-barna-kenyer.jpeg?w=1200&h=1200&s=b52a57613a58d72011ff773123b27457",
+"category": "kenyérkülönlegességek",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/glutenmentes-malnas-kepviselofank",
+"title": "Gluténmentes málnás képviselőfánk",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Ar/GK/glutenmentes-malnas-kepviselofank.jpeg?w=1200&h=1200&s=e49775eefec3ff69bba06e2c534d64ee",
+"category": "képviselőfánk",
+"minutes": 50,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/chia-magos-kokuszos-kosarkak",
+"title": "Chia magos-kókuszos kosárkák",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/bn/lq/chia-magos-kokuszos-kosarkak.jpeg?w=1200&h=1200&s=3209e45d5d123475a079d743af251b6d",
+"category": "kosárkák",
+"minutes": 20,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/novenyi-tejszines-spargakremleves-egyszeruen",
+"title": "Növényi tejszínes spárgakrémleves egyszerűen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/bW/ba/novenyi-tejszines-spargakremleves-egyszeruen.jpg?w=1200&h=1200&s=52c2112944bd20d08053195bca5219ac",
+"category": "spárgakrémleves",
+"minutes": 65,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/unnepi-sult-csirkecomb-sutotok-ripli-zsuzsi",
+"title": "Ünnepi zöldségekkel sült csirkecomb és tejszínes sütőtök, ahogy Ripli Zsuzsi készíti",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/A2/Mq/unnepi-sult-csirkecomb-sutotok-ripli-zsuzsi.jpg?w=1200&h=1200&s=fc680599462f4a3c27a0e51f2ad92596",
+"category": "zöldséges csirke",
+"minutes": 180,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/babbrownie",
+"title": "Babbrownie",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/F5/dF/babbrownie.jpeg?w=1200&h=1200&s=70ed694e093fe698089400dd73b7cb6e",
+"category": "brownie",
+"minutes": 30,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/makos-turotorta-glutenmentesen",
+"title": "Mákos túrótorta gluténmentesen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/DI/zP/makos-turotorta-glutenmentesen.jpeg?w=1200&h=1200&s=c11603cd33d289df4383af9f7f25a2cf",
+"category": "alkoholos túrótorta",
+"minutes": 85,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/glutenmentes-toltott-pogacsa",
+"title": "Gluténmentes töltött pogácsa",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/oM/z0/glutenmentes-toltott-pogacsa.jpeg?w=1200&h=1200&s=5b1e8b68926b66417f495f7923a1a244",
+"category": "kolbászos pogácsa",
+"minutes": 60,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/francia-macaron-pisztaciakremmel-malnaval",
+"title": "Francia macaron pisztáciakrémmel és málnával",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Q6/nG/francia-macaron-pisztaciakremmel-malnaval.jpeg?w=1200&h=1200&s=8f48da98971854aaec80401c30849fc0",
+"category": "macaron",
+"minutes": 60,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/glutenmentes-repatorta-tokmaggal",
+"title": "Gluténmentes répatorta, tökmaggal",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/I2/gv/glutenmentes-repatorta-tokmaggal.jpg?w=1200&h=1200&s=c96b41f736fcc19d9fe7757b755b91da",
+"category": "répatorta",
+"minutes": 80,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/epres-piskota-liszt-nelkul",
+"title": "Epres piskóta liszt nélkül",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Sv/zY/epres-piskota-liszt-nelkul.jpeg?w=1200&h=1200&s=2dc43b2e066a81d89829992152da2576",
+"category": "piskóta",
+"minutes": 60,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/rozsos-paleo-buci",
+"title": "Rozsos paleo buci",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/u6/bu/rozsos-paleo-buci.jpeg?w=1200&h=1200&s=0341828cad0a491de1d2ee9c6dc6963f",
+"category": "buci",
+"minutes": 35,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/glutenmentes-epres-turos-sutikeksz",
+"title": "Gluténmentes epres-túrós sütikeksz",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/na/F9/glutenmentes-epres-turos-sutikeksz.jpeg?w=1200&h=1200&s=9437d037a8518fa3c191a84e0be689b3",
+"category": "gyümölcsös keksz",
+"minutes": 45,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/chilis-csokoladetorta",
+"title": "Chilis csokoládétorta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/pf/fh/chilis-csokoladetorta.jpeg?w=1200&h=1200&s=f2608b7d72eac65084af645931a914ac",
+"category": "csokitorta",
+"minutes": 45,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/cukor-lisztmentes-almas-dios-muffin",
+"title": "Cukor- és lisztmentes almás-diós muffin",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/l2/Ih/cukor-lisztmentes-almas-dios-muffin.jpeg?w=1200&h=1200&s=82247920fde2e7496e09aaa07d4a98a6",
+"category": "reform muffin",
+"minutes": 30,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/lisztmentes-zabsuti",
+"title": "Lisztmentes zabsüti",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/UL/P9/lisztmentes-zabsuti.jpeg?w=1200&h=1200&s=3a5ec4027962efbaba05fb4a23e997c0",
+"category": "kevert sütemény",
+"minutes": 55,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/granatalmas-zablisztes-muffin",
+"title": "Gránátalmás-zablisztes muffin",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/co/ia/granatalmas-zablisztes-muffin.jpeg?w=1200&h=1200&s=9c99705e0fd26f22bda15ad629633fdf",
+"category": "reform muffin",
+"minutes": 35,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/diotesztas-almas-morzsapite",
+"title": "Diótésztás almás morzsapite",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/pB/yw/diotesztas-almas-morzsapite.jpeg?w=1200&h=1200&s=ed52b3ae4054238ffa5b1c96cc1b539a",
+"category": "morzsás süti",
+"minutes": 60,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/gluten-laktozmentes-mezeskalacs",
+"title": "Glutén- és laktózmentes mézeskalács",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/nL/GE/gluten-laktozmentes-mezeskalacs.jpeg?w=1200&h=1200&s=1716dab7a38907afd06b357bda6b6897",
+"category": "mézeskalács",
+"minutes": 40,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/epres-turos-fonott",
+"title": "Epres-túrós fonott",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Tc/D6/epres-turos-fonott.jpeg?w=1200&h=1200&s=432dff4e58eee77cfcadd1c39a6a14cb",
+"category": "túrós sütemény",
+"minutes": 60,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/epres-turotorta-gizitol",
+"title": "Epres túrótorta Gizitől",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/JI/ku/epres-turotorta-gizitol.jpeg?w=1200&h=1200&s=8b34e0c00f3c7fc20cc9f9bc149344a5",
+"category": "túrótorták",
+"minutes": 75,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/ricottas-szilvas-suti-hajdinaliszttel",
+"title": "Ricottás szilvás süti hajdinaliszttel",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/96/Vs/ricottas-szilvas-suti-hajdinaliszttel.jpeg?w=1200&h=1200&s=099738a1c951f741c46590d89d398e63",
+"category": "gyümölcsös süti",
+"minutes": 50,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/glutenmentes-fank",
+"title": "Gluténmentes fánk",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/6m/SS/glutenmentes-fank.jpg?w=1200&h=1200&s=7adf0e732e1e2696a729f70a459d4b8c",
+"category": "különleges fánkok",
+"minutes": 75,
+"gf": true,
+"lf": false
+},
+{
+"url": "https://www.nosalty.hu/recept/tejmentes-gofri-recept",
+"title": "Tejmentes gofri",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/TT/d7/tejmentes-gofri-recept.jpg?w=1200&h=1200&s=41056afdee8cd03ee02514861ac7e5f4",
+"category": "édes gofri",
+"minutes": 10,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/hagyomanyos-tojasos-nokedli",
+"title": "Hagyományos tojásos nokedli",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/lX/kO/hagyomanyos-tojasos-nokedli.jpeg?w=1200&h=1200&s=dbd5675eed91c893bdf08964efe4e6ee",
+"category": "tojásos nokedli",
+"minutes": 45,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/egyszeru-burgonyafozelek",
+"title": "Egyszerű vegán burgonyafőzelék",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/26/M9/egyszeru-burgonyafozelek.jpg?w=1200&h=1200&s=a2e64c1ff150bbdd59464fc0e91796f8",
+"category": "krumplifőzelék",
+"minutes": 30,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/feherbab-leves-kremes-fodros-kel",
+"title": "Krémes fehérbab-leves fodros kellel",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/El/gv/feherbab-leves-kremes-fodros-kel.jpg?w=1200&h=1200&s=a4e0068c6c382c8e77f9650823daea87",
+"category": "bableves",
+"minutes": 40,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/gyors-forditott-almatorta",
+"title": "Könnyed fordított almatorta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/kR/kk/gyors-forditott-almatorta.jpeg?w=1200&h=1200&s=cec8a05efcec55cb2be3ee238d7c8bc7",
+"category": "almatorta",
+"minutes": 80,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/indiai-voroslencseragu-buggyantott-tojas",
+"title": "Indiai vöröslencseragu buggyantott tojással",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/8E/XM/indiai-voroslencseragu-buggyantott-tojas.jpeg?w=1200&h=1200&s=a878613efa38e83af8b12ec6dfc6c3ae",
+"category": "lencsefőzelék",
+"minutes": 45,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/vizes-langos",
+"title": "Vizes lángos",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/VR/Tk/vizes-langos.jpeg?w=1200&h=1200&s=f52320f605c5188b841495476d3f8c81",
+"category": "hagyományos lángos",
+"minutes": 45,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/citromos-mandulas-hokifli",
+"title": "Citromos-mandulás hókifli",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/7x/oZ/citromos-mandulas-hokifli.jpeg?w=1200&h=1200&s=dccb630f87284c70982120d9274717af",
+"category": "hókifli",
+"minutes": 75,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/hagymas-sultbrokkoli-kremleves",
+"title": "Hagymás sültbrokkoli-krémleves",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/V5/hc/hagymas-sultbrokkoli-kremleves.jpeg?w=1200&h=1200&s=cfe7de2083fdcac5f541c09ae4f3e2a4",
+"category": "brokkolikrémleves",
+"minutes": 55,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-amerikai-palacsinta",
+"title": "Vegán amerikai palacsinta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/lp/jZ/vegan-amerikai-palacsinta.jpeg?w=1200&h=1200&s=1add7b1a3eb52993ef668657538739aa",
+"category": "amerikai palacsinta",
+"minutes": 30,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/legegyszerubb-vegan-sutotokkremleves",
+"title": "Legegyszerűbb vegán sütőtökkrémleves",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/tJ/Mu/legegyszerubb-vegan-sutotokkremleves.jpeg?w=1200&h=1200&s=88e129314c79a801720766d21bea5928",
+"category": "sütőtökkrémleves",
+"minutes": 45,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/kelkaposzta-fozelek",
+"title": "Kelkáposzta-főzelék",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/B9/Zs/kelkaposzta-fozelek.jpg?w=1200&h=1200&s=468fcc5a9172ab85214f7b530861aa57",
+"category": "kelkáposzta-főzelék",
+"minutes": 40,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/maradekmento-kokuszgolyo",
+"title": "Maradékmentő kókuszgolyó",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/vs/zY/maradekmento-kokuszgolyo.jpeg?w=1200&h=1200&s=25420bfc71ed31c7a98e6e5d43c39ad5",
+"category": "kókuszgolyó",
+"minutes": 15,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/ratatouille-azaz-francia-lecso",
+"title": "Ratatouille, azaz francia lecsó",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/lf/ab/ratatouille-azaz-francia-lecso.jpeg?w=1200&h=1200&s=4c4f3d5eef3a1d5f3be1f4da1db69354",
+"category": "lecsó",
+"minutes": 80,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/andaluz-gazpacho-paradicsom-leves-hideg-kremleves",
+"title": "Andalúz gazpacho selymesen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/rI/5S/andaluz-gazpacho-paradicsom-leves-hideg-kremleves.jpg?w=1200&h=1200&s=ae38bbcfb963eb6747c255e126e45ea0",
+"category": "gazpacho",
+"minutes": 30,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/bekebeli-puncstorta",
+"title": "Békebeli puncstorta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/KJ/0P/bekebeli-puncstorta.jpeg?w=1200&h=1200&s=58076b56f19930fb7962f5b54a084be3",
+"category": "puncstorta",
+"minutes": 220,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/kokusztejes-panna-cotta-malnaval",
+"title": "Kókusztejes panna cotta málnával",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Qg/iU/kokusztejes-panna-cotta-malnaval.jpeg?w=1200&h=1200&s=4d9cd625bba11a4897ddd1ab86f2fd5a",
+"category": "panna cotta",
+"minutes": 15,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/villamgyors-kreker",
+"title": "Villámgyors kréker",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Ea/xc/villamgyors-kreker.jpg?w=1200&h=1200&s=f781e4df56e43fab47ed021982fe5514",
+"category": "sós aprósütemény",
+"minutes": 35,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/banankenyer-muffin",
+"title": "Banánkenyérmuffin",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/2Q/Rq/banankenyer-muffin.jpeg?w=1200&h=1200&s=ce29b7416de38e65ca8cb143ec9dba22",
+"category": "banános muffin",
+"minutes": 45,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-zoldborsofozelek",
+"title": "Vegán zöldborsófőzelék",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/5p/in/vegan-zoldborsofozelek.jpeg?w=1200&h=1200&s=99647a64cb5e57f04c7c59746c4dd2e9",
+"category": "zöldborsófőzelék",
+"minutes": 50,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/nyuszis-kaposztas-hase",
+"title": "Nyuszis káposztás hasé",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/gi/2M/nyuszis-kaposztas-hase.jpeg?w=1200&h=1200&s=6a86a9416d8ad2f694b6c25bf91f1f49",
+"category": "sós aprósütemény",
+"minutes": 47,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/hamantaska",
+"title": "Omlós hámántáska",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/IZ/Wb/hamantaska.jpeg?w=1200&h=1200&s=5cb8734960a6752df2bd5f095a4dd63c",
+"category": "teasütemény",
+"minutes": 75,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/egeszseges-bananos-etcsokis-zabkeksz",
+"title": "Egészséges banános-étcsokis zabkeksz",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Ua/2i/egeszseges-bananos-etcsokis-zabkeksz.jpeg?w=1200&h=1200&s=278ae9798f7056bf0b5a335ddf2a408c",
+"category": "zabpelyhes keksz",
+"minutes": 30,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/karfiol-carbonara",
+"title": "Karfiolcarbonara",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/AM/Q6/karfiol-carbonara.jpeg?w=1200&h=1200&s=181125807b4287ebad0cfceede796659",
+"category": "carbonara",
+"minutes": 55,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/klasszikus-banankenyer",
+"title": "Klasszikus banánkenyér",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/rh/YR/klasszikus-banankenyer.jpeg?w=1200&h=1200&s=1ff3c72604c2c1e84f48729d5bf15a13",
+"category": "gyümölcskenyér",
+"minutes": 95,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/tokfozelek-tej-es-glutenmentesen",
+"title": "Tökfőzelék tej- és gluténmentesen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/2K/4B/tokfozelek-tej-es-glutenmentesen.jpg?w=1200&h=1200&s=07549f55a18079222810774159c9c4ef",
+"category": "tökfőzelék",
+"minutes": 45,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/kimchis-piritott-rizs-kimchi-bokkeumbap",
+"title": "Kimchis pirított rizs (Kimchi Bokkeumbap, 김치볶음밥)",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/cv/mo/kimchis-piritott-rizs-kimchi-bokkeumbap.jpg?w=1200&h=1200&s=20d0d4e91278c07d2ca54f364d9c962f",
+"category": "zöldséges egytálétel",
+"minutes": 25,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/ajo-blanco",
+"title": "Ajo blanco",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/tp/ma/ajo-blanco.jpg?w=1200&h=1200&s=aa2c5e787e551ebfb664504a18589e4b",
+"category": "hideg levesek",
+"minutes": 15,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/sutotok-voroslencse-dhal",
+"title": "Sütőtökös vöröslencsedhal",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/z8/zX/sutotok-voroslencse-dhal.jpg?w=1200&h=1200&s=c48420dda0d88a915e4016c492234653",
+"category": "lencsefőzelék",
+"minutes": 105,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/kerek-barhesz",
+"title": "Kerek ünnepi barhesz",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/m9/ib/kerek-barhesz.jpeg?w=1200&h=1200&s=1a4e7288d7877dbe7e4e4e934cf051ff",
+"category": "kalács",
+"minutes": 100,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/halcurry",
+"title": "Halcurry",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/e7/vD/halcurry.jpg?w=1200&h=1200&s=458e5d5130cf0fa2a8a71fc6ded571ca",
+"category": "halragu",
+"minutes": 30,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/tokeletes-paprikas-krumpli",
+"title": "Tökéletes paprikás krumpli",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/it/hF/tokeletes-paprikas-krumpli.jpeg?w=1200&h=1200&s=05c71d936c007df3d244c50869e11732",
+"category": "paprikás krumpli",
+"minutes": 80,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/kevert-almas-suti",
+"title": "Kevert almás süti",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/6x/ZK/kevert-almas-suti.jpeg?w=1200&h=1200&s=0bc20cc7b69a69877b13c821fb26a4a9",
+"category": "kevert sütemény",
+"minutes": 55,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-kalacs",
+"title": "Vegán kalács",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/LB/Tn/vegan-kalacs.jpg?w=1200&h=1200&s=af804cee33362f4135ed7b8c58b6b202",
+"category": "kalács",
+"minutes": 65,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-spenotos-lasagne",
+"title": "Vegán spenótos lasagne",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/mI/Tr/vegan-spenotos-lasagne.jpeg?w=1200&h=1200&s=494ba131bc52bfc0dc5d65ad1f868430",
+"category": "lasagne",
+"minutes": 125,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/cinnabon",
+"title": "Cinnabon, az amerikai fahéjas csiga",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/ng/PM/cinnabon.jpeg?w=1200&h=1200&s=e31e71ad32d663479845c5e252e3c426",
+"category": "fahéjas csiga",
+"minutes": 150,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/egyszeru-csicseriborso-ragu",
+"title": "Egyszerű csicseriborsó-ragu",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/6j/eT/egyszeru-csicseriborso-ragu.jpeg?w=1200&h=1200&s=40a07e7596e3240bbd7ea8374544a18f",
+"category": "zöldséges egytálétel",
+"minutes": 20,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/csokis-bananos-kakaos-muffin",
+"title": "Csokis-banános-kakaós muffin",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/iZ/9O/csokis-bananos-kakaos-muffin.jpeg?w=1200&h=1200&s=ac18b75c1d4d56df26326daf1ce7a63f",
+"category": "banános muffin",
+"minutes": 30,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/mandulas-kokuszcsok",
+"title": "Mandulás kókuszcsók",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/ua/oF/mandulas-kokuszcsok.jpeg?w=1200&h=1200&s=c490aad03576008f8d6e93b94144d78a",
+"category": "kókuszcsók",
+"minutes": 20,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/gyumolcstorta",
+"title": "Gyümölcstorta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/UZ/6e/gyumolcstorta.jpeg?w=1200&h=1200&s=b8a6c0d9d5ee414323301f5576463bd8",
+"category": "gyümölcstorta",
+"minutes": 75,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/olasz-grissini",
+"title": "Olasz grissini",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/BY/5H/olasz-grissini.jpeg?w=1200&h=1200&s=530bb4dfe3c2d5d056c9dbb7b3b8dd6d",
+"category": "grissini",
+"minutes": 22,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/almas-bogres",
+"title": "Almás bögrés",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/8L/D5/almas-bogres.jpeg?w=1200&h=1200&s=1eb4d5725b612e90fa53b3bca3f30cac",
+"category": "bögrés süti",
+"minutes": 65,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/gyors-hazi-majonez",
+"title": "Gyors házi majonéz",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/T2/Gf/gyors-hazi-majonez.jpeg?w=1200&h=1200&s=d91add34e422972701ce2f995fc31718",
+"category": "majonéz",
+"minutes": 6,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/citromfagylalt",
+"title": "Legegyszerűbb citromfagylalt",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/TI/AC/citromfagylalt.jpeg?w=1200&h=1200&s=f0290cffb493529688f1ad06d90dc71d",
+"category": "házi fagyi",
+"minutes": 10,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/tej-tojasmentes-brownie",
+"title": "Tej- és tojásmentes brownie",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/1c/ul/tej-tojasmentes-brownie.jpg?w=1200&h=1200&s=44066c12c0d9e0962941adda10ba39a2",
+"category": "brownie",
+"minutes": 30,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/babapiskota",
+"title": "Babapiskóta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/IL/HT/babapiskota.jpeg?w=1200&h=1200&s=be7a616e9c6e0c6cc53be0eb0ab603d9",
+"category": "cukros keksz",
+"minutes": 42,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/regimodi-krumplis-palacsinta",
+"title": "Régimódi krumplis palacsinta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/w0/vw/regimodi-krumplis-palacsinta.jpeg?w=1200&h=1200&s=5b86b39cb3ae8a13639a3df839ee3ddc",
+"category": "krumplis palacsinta",
+"minutes": 55,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/cukkini-brownie",
+"title": "Cukkinibrownie",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Ve/Na/cukkini-brownie.jpeg?w=1200&h=1200&s=573d207262c4a13ec1ab5158adee0b9d",
+"category": "brownie",
+"minutes": 45,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/egyszeru-vegan-habcsok",
+"title": "Egyszerű vegán habcsók",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/aj/kA/egyszeru-vegan-habcsok.jpeg?w=1200&h=1200&s=85798223745de0344e7ae781db78af5a",
+"category": "habcsók",
+"minutes": 130,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/mentes-csokitorta",
+"title": "Mentes csokitorta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/9m/qM/mentes-csokitorta.jpeg?w=1200&h=1200&s=ef6caf513e0b337377e5d84787d2d4cf",
+"category": "csokitorta",
+"minutes": 40,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/futyulo-sargarepa-kremleves",
+"title": "Fütyülő sárgarépa-krémleves",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Q4/P4/futyulo-sargarepa-kremleves.jpeg?w=1200&h=1200&s=d0ece6ea99a34fd63aa0f21268cb61e3",
+"category": "sárgarépakrém-leves",
+"minutes": 50,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/cukormentes-gyors-kokuszos-keksz",
+"title": "Cukormentes gyors kókuszos keksz",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/PU/lL/cukormentes-gyors-kokuszos-keksz.jpeg?w=1200&h=1200&s=d0bf1b4ac1e684759efe336e0d0a224a",
+"category": "kókuszos keksz",
+"minutes": 25,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/ludlab-torta-ahogy-csokoladeimado-kesziti",
+"title": "Lúdláb torta ahogy Csokoládéimádó készíti",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/mp/db/ludlab-torta-ahogy-csokoladeimado-kesziti.jpeg?w=1200&h=1200&s=045a41908c4fbaf9f20e3d39bf637f45",
+"category": "lúdláb torta",
+"minutes": 60,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/bao-dim-dum-kinai-gozbatyu",
+"title": "Bao dim sum, a darált hússal töltött kínai gőzbatyuk",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/pH/9G/bao-dim-dum-kinai-gozbatyu.jpeg?w=1200&h=1200&s=78d9870ad8cd936fec9f56a38478868d",
+"category": "batyu",
+"minutes": 100,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/voroslencse-kremleves-kokusztejjel",
+"title": "Vöröslencse-krémleves kókusztejjel",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Ds/Vm/voroslencse-kremleves-kokusztejjel.jpeg?w=1200&h=1200&s=99cdf2c4bf50beefe7d6e4339516528e",
+"category": "krémleves",
+"minutes": 45,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/zabkeksz-4-osszetevobol",
+"title": "Zabkeksz 4 összetevőből",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/vm/GK/zabkeksz-4-osszetevobol.jpeg?w=1200&h=1200&s=2ad482c15ad56bf8be2be8d9bb8eccb3",
+"category": "zabpelyhes keksz",
+"minutes": 30,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/hagyomanyos-majonez",
+"title": "Hagyományos majonéz",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/c7/u1/hagyomanyos-majonez.jpg?w=1200&h=1200&s=32efe50701a15bf9f2c00da88b9df23b",
+"category": "majonéz",
+"minutes": 10,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-voroslencse-dhal",
+"title": "Vegán vöröslencse dhal",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Xb/Ja/vegan-voroslencse-dhal.jpeg?w=1200&h=1200&s=e7320f7e264b874f87ff2b7147f4071f",
+"category": "különleges főzelékek",
+"minutes": 70,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-gofri",
+"title": "Vegán gofri",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Bb/M6/vegan-gofri.jpeg?w=1200&h=1200&s=1ad1970604cc1e85bebb468e7e2c2739",
+"category": "különleges gofri",
+"minutes": 40,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/mekis-almaspite",
+"title": "Mekis almás pite",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/nf/zE/mekis-almaspite.jpeg?w=1200&h=1200&s=47becfed557c03c74e4b6c0919ea2c7b",
+"category": "almás pite",
+"minutes": 30,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-csokitorta",
+"title": "Vegán csokitorta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/TL/i2/vegan-csokitorta.jpeg?w=1200&h=1200&s=4130d9c976c138eba0cc75b20a894d18",
+"category": "csokitorta",
+"minutes": 70,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/tarkonyos-csirkeraguleves-tejmentesen",
+"title": "Tárkonyos csirkeraguleves tejmentesen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/J6/CB/tarkonyos-csirkeraguleves-tejmentesen.jpg?w=1200&h=1200&s=2b30170a7f6d51eccbb7c5da1e6c91e6",
+"category": "raguleves",
+"minutes": 55,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/gombapaprikas-vegan-tejmentes",
+"title": "Gombapaprikás tejmentesen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/nN/w7/gombapaprikas-vegan-tejmentes.jpeg?w=1200&h=1200&s=c7f7f539f78d916669db074ac1922f1f",
+"category": "gombapörkölt",
+"minutes": 45,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/voroslencsefozelek-citromos-husgolyokkal",
+"title": "Vöröslencse-főzelék citromos húsgolyókkal",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/jk/Ub/voroslencsefozelek-citromos-husgolyokkal.jpeg?w=1200&h=1200&s=4cc40b7d75b5058c68be57e5a31d960e",
+"category": "lencsefőzelék",
+"minutes": 65,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/egyszeru-es-laktozmentes-csokoladetorta",
+"title": "Egyszerű és laktózmentes csokoládétorta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/dW/dE/egyszeru-es-laktozmentes-csokoladetorta.jpeg?w=1200&h=1200&s=7718d8c78c310249b591c16c9345728e",
+"category": "csokitorta",
+"minutes": 170,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-rizskoch",
+"title": "Szuperegyszerű mentes rizskoch",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/J6/mE/vegan-rizskoch.jpeg?w=1200&h=1200&s=660f263bfc7f3eb4e40b64e622febf80",
+"category": "rizsfelfújt",
+"minutes": 65,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/mindenmentes-kokuszos-lime-pite",
+"title": "Kókuszos lime-pite sütés nélkül",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/1o/MV/mindenmentes-kokuszos-lime-pite.jpeg?w=1200&h=1200&s=ae048da2c6a9c701d940a11a2736ed72",
+"category": "citromos pite",
+"minutes": 40,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/kelbimbo-salata-lazac-alma-dio-airfryer",
+"title": "Őszies sültkelbimbó-saláta roston sült lazaccal",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/6C/78/kelbimbo-salata-lazac-alma-dio-airfryer.jpg?w=1200&h=1200&s=4598ce2a03b1744a09a4851db7180d02",
+"category": "lazacreceptek",
+"minutes": 45,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/2-hozzavalos-mindenmentes-vegan-csodapuding",
+"title": "2 hozzávalós, mindenmentes, vegán csodapuding",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/fL/jY/2-hozzavalos-mindenmentes-vegan-csodapuding.jpeg?w=1200&h=1200&s=f09734d6fecae34af73dd5f47b008dff",
+"category": "puding",
+"minutes": 25,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/basbousa-vegan-mentes-arab-suti",
+"title": "Basbousa, a szirupos darasüti (vegán verzió)",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/VT/09/basbousa-vegan-mentes-arab-suti.jpg?w=1200&h=1200&s=198e2cc64eb75949d5b0a315b7cfb4ab",
+"category": "kevert sütemény",
+"minutes": 55,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/kokuszos-bananmuffin",
+"title": "Kókuszos banánmuffin",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/fb/Ak/kokuszos-bananmuffin.jpeg?w=1200&h=1200&s=991c2ec09d1129d73e9046e70eb755b2",
+"category": "banános muffin",
+"minutes": 50,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/toszkan-szolos-lepeny-schiacciata-alluva",
+"title": "Toszkán szőlős lepény (Schiacciata all'uva)",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/vo/RZ/toszkan-szolos-lepeny-schiacciata-alluva.jpg?w=1200&h=1200&s=32318caffdf0df9845bf3d26996de09e",
+"category": "gyümölcsös kelt tészta",
+"minutes": 80,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/currys-kokusztejes-karfiolkremleves",
+"title": "Currys-kókusztejes karfiolkrémleves",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/1Y/rM/currys-kokusztejes-karfiolkremleves.jpeg?w=1200&h=1200&s=9259a81bcbeb87f7b9b428875799d531",
+"category": "zöldségkrémleves",
+"minutes": 45,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/dios-csokolades-habcsokhalmok",
+"title": "Diós-csokoládés habcsókhalmok",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Wj/c6/dios-csokolades-habcsokhalmok.jpeg?w=1200&h=1200&s=e76d5dab41e8837cb23a2f044c865425",
+"category": "habcsók",
+"minutes": 80,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/magyaros-nokedli",
+"title": "Magyaros nokedli",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Vj/Wy/magyaros-nokedli.jpeg?w=1200&h=1200&s=780f73171b51a64b76048a75572e1de6",
+"category": "húsos egytálételek",
+"minutes": 35,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/la-ribollita-a-toszkan-babos-keles-egytal",
+"title": "La ribollita, a toszkán babos-keles egytál",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/C1/6i/la-ribollita-a-toszkan-babos-keles-egytal.jpg?w=1200&h=1200&s=1689c3d4c9c925d54be83ee4b7be8eb2",
+"category": "babos egytálételek",
+"minutes": 65,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/pbj-sutik",
+"title": "PB&J sütik",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Mw/TN/pbj-sutik.jpeg?w=1200&h=1200&s=090a60eba280779aa980f4c659c45e22",
+"category": "zabpelyhes keksz",
+"minutes": 32,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/csokolades-malnas-zabkasa",
+"title": "Csokoládés málnás zabkása",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Ks/gD/csokolades-malnas-zabkasa.jpeg?w=1200&h=1200&s=06befaca4f6eb8dac100ed273450e979",
+"category": "kása",
+"minutes": 15,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/kaves-mogyorovajas-jegkremek",
+"title": "Kávés-mogyoróvajas jégkrémek",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/XV/lS/kaves-mogyorovajas-jegkremek.jpeg?w=1200&h=1200&s=7913338edfb670368cd45387653db250",
+"category": "házi fagyi",
+"minutes": 90,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/avokados-csokimousse",
+"title": "Avokádós csokimousse",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Kh/z6/avokados-csokimousse.jpeg?w=1200&h=1200&s=941646187b4dfa03c950ef5a86203d91",
+"category": "csokikrém",
+"minutes": 10,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/azsiai-gozolt-zoldseges-batyu",
+"title": "Ázsiai gőzölt zöldséges batyu",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/uJ/RU/azsiai-gozolt-zoldseges-batyu.jpeg?w=1200&h=1200&s=1a41091b166ebdfd0a1036ed4448a677",
+"category": "töltött kelt tészta",
+"minutes": 50,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/fekete-szezammagos-cukormentes-edesburgonya-muffin",
+"title": "Fekete szezámmagos cukormentes édesburgonya muffin",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/7r/s1/fekete-szezammagos-cukormentes-edesburgonya-muffin.jpeg?w=1200&h=1200&s=daa5213cfc55917a23d9f47cee3c229b",
+"category": "reform muffin",
+"minutes": 35,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/sutotok-lasagne-teszta-nelkul-csak-zoldsegekbol-2",
+"title": "Sütőtöklasagne – tészta nélkül, csak zöldségekből",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/pR/92/sutotok-lasagne-teszta-nelkul-csak-zoldsegekbol-2.jpeg?w=1200&h=1200&s=ca221a378056bdfc01b2dbdacfbb8414",
+"category": "rakott zöldség",
+"minutes": 110,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/brios-tojas-es-laktozmentesen",
+"title": "Briós tojás- és laktózmentesen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Fb/XD/brios-tojas-es-laktozmentesen.jpeg?w=1200&h=1200&s=7c1641bc3ebb1ab5000d61a2bf21be6b",
+"category": "briós",
+"minutes": 45,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/taralli-az-olcso-olasz-borkorcsolya",
+"title": "Taralli, az olcsó olasz borkorcsolya",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Os/gc/taralli-az-olcso-olasz-borkorcsolya.jpeg?w=1200&h=1200&s=3dd344260b06748900731632b1f145a9",
+"category": "sós masni",
+"minutes": 65,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/krumplis-rakott-padlizsan-papa-alexie-modra",
+"title": "Krumplis rakott padlizsán, Papa Alexie módra",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/mg/Zn/krumplis-rakott-padlizsan-papa-alexie-modra.jpg?w=1200&h=1200&s=6f6410f94b1a1cf6759ef796aae65f84",
+"category": "rakott zöldség",
+"minutes": 100,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-babapiskota",
+"title": "Tojásmentes babapiskóta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/tb/eK/vegan-babapiskota.jpeg?w=1200&h=1200&s=3614c74bfc5abf0374bdc6d76c9f3935",
+"category": "cukros keksz",
+"minutes": 32,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/legegyszerubb-almas-pite",
+"title": "A legegyszerűbb almás pite",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/TF/55/legegyszerubb-almas-pite.jpeg?w=1200&h=1200&s=409c0f4b28d9191f8b5af6dfad35db77",
+"category": "almás pite",
+"minutes": 20,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/kokusztejes-zoldcitromos-panna-cotta",
+"title": "Kókusztejes-zöldcitromos panna cotta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Yc/En/kokusztejes-zoldcitromos-panna-cotta.jpg?w=1200&h=1200&s=abf6755fa2bee71a384365b69b632ae5",
+"category": "panna cotta",
+"minutes": 25,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/nyers-csupa-csoki-torta",
+"title": "Nyers csupa csoki torta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/zU/7E/nyers-csupa-csoki-torta.jpeg?w=1200&h=1200&s=e3422889b6ec2436b4918f29eea4f6f2",
+"category": "csokitorta",
+"minutes": 30,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/fahejastekercs-palacsinta",
+"title": "Fahéjastekercs-palacsinta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/ZE/VG/fahejastekercs-palacsinta.jpg?w=1200&h=1200&s=42fed91639b73eb15a5cdb4f331a3611",
+"category": "amerikai palacsinta",
+"minutes": 30,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/csokis-kaves-hideg-zabkasa",
+"title": "Csokis-kávés hideg zabkása",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/xD/UR/csokis-kaves-hideg-zabkasa.jpeg?w=1200&h=1200&s=7ef4dd412a5c345fc4c7b089b9eaa2f8",
+"category": "kása",
+"minutes": 10,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/malnas-chiamagos-jegpop",
+"title": "Málnás-chiamagos jégpop",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/zV/nE/malnas-chiamagos-jegpop.jpeg?w=1200&h=1200&s=03a447dfb202a50f1cedeac49a18b35e",
+"category": "gyümölcsfagyi",
+"minutes": 20,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-kalacs-hummusszal-es-zoldsegekkel",
+"title": "Vegán kalács hummusszal és zöldségekkel",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/GI/8C/vegan-kalacs-hummusszal-es-zoldsegekkel.jpeg?w=1200&h=1200&s=4aeab1f74a78386ce4974f5f49ff13f3",
+"category": "kalács",
+"minutes": 70,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-sutotokkel-dioval-toltott-koszoru",
+"title": "Vegán sütőtökkel és dióval töltött koszorú",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/wo/rw/vegan-sutotokkel-dioval-toltott-koszoru.jpeg?w=1200&h=1200&s=9dfd750730c0e91b2301b1b08c95ece3",
+"category": "töltött kelt tészta",
+"minutes": 90,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/limos-chilis-dinnyefagyo",
+"title": "Chilis, lime-os dinnyefagyi",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/i5/kS/limos-chilis-dinnyefagyo.jpeg?w=1200&h=1200&s=31f3b541e45a7c4addb3cfe00f68f62d",
+"category": "sorbet",
+"minutes": 300,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/paleo-kortes-mandulas-forditott-torta",
+"title": "Paleo körtés mandulás fordított torta",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/iZ/xH/paleo-kortes-mandulas-forditott-torta.jpg?w=1200&h=1200&s=978f3e87fdafadf438fec80da0a959d5",
+"category": "fordított torta",
+"minutes": 60,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/porehagyma-kremleves-piritott-gombaval",
+"title": "Póréhagyma-krémleves pirított gombával",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/ei/td/porehagyma-kremleves-piritott-gombaval.jpg?w=1200&h=1200&s=b7754eda65bfe079542d06f270e78b85",
+"category": "hagymakrémleves",
+"minutes": 40,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/kokuszos-fott-zabkasa-maracujaval",
+"title": "Kókuszos főtt zabkása maracujával",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/gx/f4/kokuszos-fott-zabkasa-maracujaval.jpeg?w=1200&h=1200&s=f4d47fba1a4515cb93f4e8edb0303c37",
+"category": "kása",
+"minutes": 14,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/sajtos-perec-laktozmentesen",
+"title": "Sajtos perec laktózmentesen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Fc/wh/sajtos-perec-laktozmentesen.jpg?w=1200&h=1200&s=075c4d2fa21e05a543c18b423e6a0b79",
+"category": "pereckék",
+"minutes": 90,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/bodzabogyosorbet",
+"title": "Bodzabogyósorbet",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Q5/pv/bodzabogyosorbet.jpg?w=1200&h=1200&s=20e9f6291819a899bb5d5cad40e73feb",
+"category": "gyümölcsfagyi",
+"minutes": 30,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-epres-kolesturos-galette",
+"title": "Vegán epres-kölestúrós galette",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Ew/Y0/vegan-epres-kolesturos-galette.jpeg?w=1200&h=1200&s=4db2916a81d6ec0ed62e06246e657f16",
+"category": "epres pite",
+"minutes": 50,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/medvehagymas-tonkoly-pogacsa",
+"title": "Medvehagymás tönkölypogácsa",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/e8/gX/medvehagymas-tonkoly-pogacsa.jpeg?w=1200&h=1200&s=4cba99a0d76b585e260976f13a948fbc",
+"category": "medvehagymás pogácsa",
+"minutes": 60,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/fitt-barackos-cukkinis-kocka",
+"title": "Fitt barackos-cukkinis kocka",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/fh/fe/fitt-barackos-cukkinis-kocka.jpeg?w=1200&h=1200&s=c678a522f92b1de358b6d50fddecca6a",
+"category": "kevert sütemény",
+"minutes": 60,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/vegan-zoldfuszeres-kesuontet",
+"title": "Vegán, zöldfűszeres kesuöntet",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/AI/q1/vegan-zoldfuszeres-kesuontet.jpeg?w=1200&h=1200&s=4ecd840237eaf4d985427cb416771b23",
+"category": "különleges szószok",
+"minutes": 10,
+"gf": false,
+"lf": true
+},
+{
+"url": "https://www.nosalty.hu/recept/citrusos-almas-sutotokkremleves",
+"title": "Citrusos-almás sütőtökkrémleves",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/C3/8E/citrusos-almas-sutotokkremleves.jpeg?w=1200&h=1200&s=87ec376dcf864a8eac32a01a652ced14",
+"category": "sütőtökkrémleves",
+"minutes": 75,
+"gf": false,
+"lf": true
+}
+]
