@@ -39,7 +39,7 @@ for meal, (path, mp) in MEALS.items():
 out = []
 for u, meal in todo.items():
     r = old.get(u)
-    if not r or "ing_gf" not in r:
+    if not r or "ing" not in r:
         try:
             h = get(u)
             d = next(json.loads(m) for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S) if '"Recipe"' in m)
@@ -50,7 +50,7 @@ for u, meal in todo.items():
         cat = d.get("recipeCategory", ""); cat = cat if isinstance(cat, str) else ", ".join(cat)
         ing = " | ".join(d.get("recipeIngredient", []))
         r = {"url": u, "title": d.get("name"), "image": img, "category": cat, "minutes": None,
-             "ing_gf": not GLUTEN.search(ing), "ing_lf": not DAIRY.search(ing)}
+             "ing": re.sub(r"[\d/.,]+", "", ing).lower(), "ing_gf": not GLUTEN.search(ing), "ing_lf": not DAIRY.search(ing)}
         m = re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?", d.get("totalTime", "") or "")
         if m and (m[1] or m[2]): r["minutes"] = int(m[1] or 0) * 60 + int(m[2] or 0)
     if meal in ("lunch", "dinner") and SWEET.search(f"{r['title']} {r['category']}"): continue

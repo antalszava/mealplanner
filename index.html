@@ -24,6 +24,8 @@
   a.card img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#eee}
   .t{padding:10px}.t b{display:block}.t small{color:var(--mute)}
   .badge{display:inline-block;font-size:.7rem;padding:1px 6px;border-radius:8px;background:#e6f2e6;margin-right:4px}
+  .txt{flex:1 1 240px;padding:7px 10px;border:1px solid #ccc;border-radius:8px;font:inherit}
+  select.chip{font:inherit}
   #msg{padding:16px;max-width:1000px;margin:auto;color:var(--mute)}
 </style>
 </head>
@@ -33,6 +35,11 @@
   <div class="bar">
     <label class="chip"><input type="checkbox" id="gf" checked> Gluténmentes</label>
     <label class="chip"><input type="checkbox" id="lf"> Laktózmentes</label>
+    <select id="meat" class="chip"><option value="">Hús: mindegy</option><option value="no">Húsmentes</option><option value="yes">Húsos</option></select>
+  </div>
+  <div class="bar" style="margin-top:8px">
+    <input id="inc" class="txt" placeholder="Legyen benne (vesszővel): csirke, rizs">
+    <input id="exc" class="txt" placeholder="Ne legyen benne (vesszővel)">
   </div>
 </header>
 <div class="days" id="days"></div>
@@ -40,9 +47,10 @@
 <div id="meals"></div>
 <script>
 const SECTIONS = [['breakfast','🥣 Reggeli',3],['lunch','🍲 Ebéd',5],['dinner','🍽️ Vacsora',5],['dessert','🍰 Desszert',1]];
-const HISTORY = 7;
+const HISTORY = 7, FUTURE = 7;
+const DEFAULT_EXC = 'paprika, káposzta, borsó, sertés, karfiol, köles';
 const DAY_MS = 864e5;
-let all = [], offset = 0; // offset: 0 = today, 1 = yesterday ...
+let all = [], offset = 0; // offset: 0 = today, 1 = yesterday ..., -1 = tomorrow
 
 // seeded PRNG (mulberry32) → deterministic shuffle, so each day's picks are
 // reproducible and the last 7 days need no storage.
@@ -56,9 +64,20 @@ function dayNumber(off){ // local-date based day index
   const d=new Date(); d.setHours(12,0,0,0);
   return Math.floor(d.getTime()/DAY_MS)-off;
 }
+// accent-insensitive lowercase, so "kaposzta" matches "káposzta"
+const norm=t=>(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const terms=id=>norm(document.getElementById(id).value).split(',').map(x=>x.trim()).filter(Boolean);
+const MEAT=/hus|csirke|pulyka|kacsa|liba|sertes|marha|borju|barany|nyul|szarvas|vaddiszno|bacon|szalonna|kolbasz|sonka|szalami|virsli|parizer|\bhal|tonhal|lazac|ponty|harcsa|pisztrang|szardinia|hering|garnela|rak\b|kagylo|tintahal|tenger gyum/;
+function hay(r){return r._h||(r._h=norm(r.title+' '+(r.ing||'')))}
 function pool(meal){
   const gf=document.getElementById('gf').checked, lf=document.getElementById('lf').checked;
-  return all.filter(r=>r.meal===meal&&(!gf||r.gf)&&(!lf||r.lf)).sort((a,b)=>a.url<b.url?-1:1);
+  const meat=document.getElementById('meat').value, inc=terms('inc'), exc=terms('exc');
+  return all.filter(r=>{
+    if(r.meal!==meal||(gf&&!r.gf)||(lf&&!r.lf)) return false;
+    const h=hay(r);
+    if(meat&&MEAT.test(h)!==(meat==='yes')) return false;
+    return inc.every(t=>h.includes(t))&&!exc.some(t=>h.includes(t));
+  }).sort((a,b)=>a.url<b.url?-1:1);
 }
 function picks(meal,n,off){
   const p=pool(meal); if(!p.length) return [];
@@ -67,17 +86,18 @@ function picks(meal,n,off){
   return Array.from({length:Math.min(n,p.length)},(_,i)=>order[(((d*n+i)%p.length)+p.length)%p.length]);
 }
 function label(off){
-  if(off===0) return 'Ma'; if(off===1) return 'Tegnap';
+  if(off===0) return 'Ma'; if(off===1) return 'Tegnap'; if(off===-1) return 'Holnap';
   const d=new Date(Date.now()-off*DAY_MS);
   return d.toLocaleDateString('hu-HU',{weekday:'short',month:'numeric',day:'numeric'});
 }
 function render(){
   const days=document.getElementById('days'); days.innerHTML='';
-  for(let o=0;o<HISTORY;o++){
+  for(let o=HISTORY;o>=-FUTURE;o--){
     const b=document.createElement('button'); b.textContent=label(o);
     if(o===offset) b.className='on';
     b.onclick=()=>{offset=o;render()}; days.append(b);
   }
+  const on=days.querySelector('.on'); if(on) days.scrollLeft=on.offsetLeft-days.clientWidth/2+on.clientWidth/2;
   const root=document.getElementById('meals'); root.innerHTML='';
   const msg=document.getElementById('msg'); msg.textContent='';
   for(const [meal,title,n] of SECTIONS){
@@ -100,7 +120,10 @@ function card(r){
     if(r.lf) badges.insertAdjacentHTML('beforeend','<span class="badge">LM</span>');
     t.append(b,s,badges); a.append(img,t); return a;
 }
-document.getElementById('gf').onchange=document.getElementById('lf').onchange=render;
+const exc=document.getElementById('exc');
+exc.value=localStorage.getItem('exc')??DEFAULT_EXC;
+for(const id of ['gf','lf','meat']) document.getElementById(id).onchange=render;
+for(const id of ['inc','exc']) document.getElementById(id).oninput=()=>{if(id==='exc')localStorage.setItem('exc',exc.value);render()};
 fetch('recipes.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{all=d;render()})
   .catch(()=>{document.getElementById('msg').textContent='Nem sikerült betölteni a recepteket.'});
 </script>
