@@ -101,7 +101,7 @@ function card(r){
     t.append(b,s,badges); a.append(img,t); return a;
 }
 document.getElementById('gf').onchange=document.getElementById('lf').onchange=render;
-fetch('recipes.json').then(r=>r.json()).then(d=>{all=d;render()})
+fetch('recipes.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{all=d;render()})
   .catch(()=>{document.getElementById('msg').textContent='Nem sikerült betölteni a recepteket.'});
 </script>
 </body>
