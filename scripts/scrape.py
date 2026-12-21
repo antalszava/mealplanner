@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Collect savory nosalty.hu recipes (főétel, előétel) into recipes.json.
+"""Collect savory nosalty.hu recipes by meal type (reggeli, ebéd, vacsora, desszert) into recipes.json.
 Flags: gf/lf = on nosalty's gluten-/lactose-free lists, or ingredients contain no
 gluten / dairy keywords. Stores only title, link, image URL, category, time."""
 import json, re, time, sys, urllib.request, pathlib
 
 BASE = "https://www.nosalty.hu"
-SAVORY = {"/receptek/fogas/foetel": 120, "/receptek/fogas/eloetel": 40}
+MEALS = {"breakfast": ("/receptek/mikor/reggeli", 25), "lunch": ("/receptek/mikor/ebed", 30),
+         "dinner": ("/receptek/mikor/vacsora", 30), "dessert": ("/receptek/fogas/desszert", 15)}
 FLAG_LISTS = {"gf": "/receptek/kategoria/mentes-receptek/glutenmentes-receptek",
               "lf": "/receptek/kategoria/mentes-receptek/laktozmentes-receptek"}
 OUT = pathlib.Path(__file__).parent.parent / "recipes.json"
@@ -31,12 +32,12 @@ def listing(path, maxp):
 
 old = {r["url"]: r for r in json.loads(OUT.read_text())} if OUT.exists() else {}
 listed = {k: set(listing(p, 60)) for k, p in FLAG_LISTS.items()}
-urls = []
-for path, mp in SAVORY.items():
-    urls += [u for u in listing(path, mp) if u not in urls]
+todo = {}  # url -> meal
+for meal, (path, mp) in MEALS.items():
+    for u in listing(path, mp): todo.setdefault(u, meal)
 
 out = []
-for u in urls:
+for u, meal in todo.items():
     r = old.get(u)
     if not r or "ing_gf" not in r:
         try:
@@ -52,11 +53,12 @@ for u in urls:
              "ing_gf": not GLUTEN.search(ing), "ing_lf": not DAIRY.search(ing)}
         m = re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?", d.get("totalTime", "") or "")
         if m and (m[1] or m[2]): r["minutes"] = int(m[1] or 0) * 60 + int(m[2] or 0)
-    if SWEET.search(f"{r['title']} {r['category']}"): continue
+    if meal in ("lunch", "dinner") and SWEET.search(f"{r['title']} {r['category']}"): continue
+    r["meal"] = meal
     r["gf"] = u in listed["gf"] or r["ing_gf"]
     r["lf"] = u in listed["lf"] or r["ing_lf"]
     r["gf_certified"] = u in listed["gf"]
     out.append(r)
     if len(out) % 50 == 0: OUT.write_text(json.dumps(out, ensure_ascii=False, indent=0))
 OUT.write_text(json.dumps(out, ensure_ascii=False, indent=0))
-print(len(out), "recipes;", sum(r["gf"] for r in out), "gf;", sum(r["gf_certified"] for r in out), "certified")
+print(len(out), "recipes;", {m: sum(r["meal"] == m and r["gf"] for r in out) for m in MEALS}, "gf by meal")

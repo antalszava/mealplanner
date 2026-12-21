@@ -17,7 +17,9 @@
   .days{display:flex;gap:6px;overflow-x:auto;padding:12px 16px;max-width:1000px;margin:auto}
   .days button{flex:0 0 auto;padding:8px 12px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;font:inherit}
   .days button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-  main{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;padding:0 16px 32px;max-width:1000px;margin:auto}
+  section{max-width:1000px;margin:auto;padding:0 16px}
+  section h2{margin:20px 0 8px;font-size:1.15rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;padding-bottom:8px}
   a.card{background:var(--card);border-radius:10px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 1px 4px #0002;display:flex;flex-direction:column}
   a.card img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#eee}
   .t{padding:10px}.t b{display:block}.t small{color:var(--mute)}
@@ -27,7 +29,7 @@
 </head>
 <body>
 <header>
-  <h1>🍽️ Mit együnk? <small style="font-weight:400;color:var(--mute)">napi 10 recept</small></h1>
+  <h1>🍽️ Mit együnk? <small style="font-weight:400;color:var(--mute)">napi menü</small></h1>
   <div class="bar">
     <label class="chip"><input type="checkbox" id="gf" checked> Gluténmentes</label>
     <label class="chip"><input type="checkbox" id="lf"> Laktózmentes</label>
@@ -35,9 +37,10 @@
 </header>
 <div class="days" id="days"></div>
 <div id="msg"></div>
-<main id="list"></main>
+<div id="meals"></div>
 <script>
-const PER_DAY = 10, HISTORY = 7;
+const SECTIONS = [['breakfast','🥣 Reggeli',3],['lunch','🍲 Ebéd',5],['dinner','🍽️ Vacsora',5],['dessert','🍰 Desszert',1]];
+const HISTORY = 7;
 const DAY_MS = 864e5;
 let all = [], offset = 0; // offset: 0 = today, 1 = yesterday ...
 
@@ -53,15 +56,15 @@ function dayNumber(off){ // local-date based day index
   const d=new Date(); d.setHours(12,0,0,0);
   return Math.floor(d.getTime()/DAY_MS)-off;
 }
-function pool(){
+function pool(meal){
   const gf=document.getElementById('gf').checked, lf=document.getElementById('lf').checked;
-  return all.filter(r=>(!gf||r.gf)&&(!lf||r.lf)).sort((a,b)=>a.url<b.url?-1:1);
+  return all.filter(r=>r.meal===meal&&(!gf||r.gf)&&(!lf||r.lf)).sort((a,b)=>a.url<b.url?-1:1);
 }
-function picks(off){
-  const p=pool(); if(!p.length) return [];
-  const order=shuffled(p,12345), d=dayNumber(off);
+function picks(meal,n,off){
+  const p=pool(meal); if(!p.length) return [];
+  const order=shuffled(p,12345+meal.length*7), d=dayNumber(off);
   // consecutive slices of one fixed shuffle → no repeats until the pool is used up
-  return Array.from({length:Math.min(PER_DAY,p.length)},(_,i)=>order[(((d*PER_DAY+i)%p.length)+p.length)%p.length]);
+  return Array.from({length:Math.min(n,p.length)},(_,i)=>order[(((d*n+i)%p.length)+p.length)%p.length]);
 }
 function label(off){
   if(off===0) return 'Ma'; if(off===1) return 'Tegnap';
@@ -75,10 +78,17 @@ function render(){
     if(o===offset) b.className='on';
     b.onclick=()=>{offset=o;render()}; days.append(b);
   }
-  const p=pool(), list=document.getElementById('list'), msg=document.getElementById('msg');
-  list.innerHTML='';
-  msg.textContent = p.length ? `${p.length} recept a szűrésnek megfelelően.` : 'Nincs recept ezekkel a szűrőkkel.';
-  for(const r of picks(offset)){
+  const root=document.getElementById('meals'); root.innerHTML='';
+  const msg=document.getElementById('msg'); msg.textContent='';
+  for(const [meal,title,n] of SECTIONS){
+    const sec=document.createElement('section'), h=document.createElement('h2'), g=document.createElement('div');
+    h.textContent=title; g.className='grid'; sec.append(h,g); root.append(sec);
+    const ps=picks(meal,n,offset);
+    if(!ps.length){g.textContent='Nincs recept ezekkel a szűrőkkel.';continue}
+    for(const r of ps) g.append(card(r));
+  }
+}
+function card(r){
     const a=document.createElement('a'); a.className='card'; a.href=r.url; a.target='_blank'; a.rel='noopener';
     const img=document.createElement('img'); img.loading='lazy'; img.alt=''; if(r.image) img.src=r.image;
     const t=document.createElement('div'); t.className='t';
@@ -88,8 +98,7 @@ function render(){
     const badges=document.createElement('div');
     if(r.gf) badges.insertAdjacentHTML('beforeend',`<span class="badge" title="${r.gf_certified?'Nosalty gluténmentesként jelöli':'A hozzávalók alapján valószínűleg gluténmentes – ellenőrizd a címkéket!'}">${r.gf_certified?'GM ✓':'GM?'}</span>`);
     if(r.lf) badges.insertAdjacentHTML('beforeend','<span class="badge">LM</span>');
-    t.append(b,s,badges); a.append(img,t); list.append(a);
-  }
+    t.append(b,s,badges); a.append(img,t); return a;
 }
 document.getElementById('gf').onchange=document.getElementById('lf').onchange=render;
 fetch('recipes.json').then(r=>r.json()).then(d=>{all=d;render()})
