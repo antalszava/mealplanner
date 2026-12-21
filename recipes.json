@@ -1330,12 +1330,12 @@
 "gf_certified": false
 },
 {
-"url": "https://www.nosalty.hu/recept/pisztacia-babka-laktozmentes",
-"title": "Pisztáciás babka",
-"image": "https://image-api.nosalty.hu/nosalty/images/recipes/D3/Z9/pisztacia-babka-laktozmentes.jpg?w=1200&h=1200&s=5def78df7846b794b71b96ae0f7f42fc",
-"category": "kalács",
-"minutes": 60,
-"ing": " g finomliszt |  ml zabtej natrue barista pisztácia zabital |  tasak ( gr) instant élesztő |  g cukor |  csomag vaníliás cukor |  csipet só |  db tojássárgája |  g tejmentes margarin |  g pisztáciakrém % pisztáciából |  ek méz |  g sótlan pisztácia |  ml zabtej natrue barista pisztácia zabital |  g porcukor",
+"url": "https://www.nosalty.hu/recept/sos-perec-hazi",
+"title": "Sós perec házilag",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/1d/tW/sos-perec-hazi.jpg?w=1200&h=1200&s=dfe6850d162f4557b1b63b3376c707b2",
+"category": "perec",
+"minutes": 45,
+"ing": " g finomliszt |  ml tej |  teáskanál méz |  g élesztő |  tk só |  g vaj |  db tojás a lekenéshez |  ek finomliszt |  tk só |  ml víz",
 "ing_gf": false,
 "ing_lf": false,
 "meal": "breakfast",
@@ -1344,12 +1344,12 @@
 "gf_certified": false
 },
 {
-"url": "https://www.nosalty.hu/recept/sos-perec-hazi",
-"title": "Sós perec házilag",
-"image": "https://image-api.nosalty.hu/nosalty/images/recipes/1d/tW/sos-perec-hazi.jpg?w=1200&h=1200&s=dfe6850d162f4557b1b63b3376c707b2",
-"category": "perec",
-"minutes": 45,
-"ing": " g finomliszt |  ml tej |  teáskanál méz |  g élesztő |  tk só |  g vaj |  db tojás a lekenéshez |  ek finomliszt |  tk só |  ml víz",
+"url": "https://www.nosalty.hu/recept/pisztacia-babka-laktozmentes",
+"title": "Pisztáciás babka",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/D3/Z9/pisztacia-babka-laktozmentes.jpg?w=1200&h=1200&s=5def78df7846b794b71b96ae0f7f42fc",
+"category": "kalács",
+"minutes": 60,
+"ing": " g finomliszt |  ml zabtej natrue barista pisztácia zabital |  tasak ( gr) instant élesztő |  g cukor |  csomag vaníliás cukor |  csipet só |  db tojássárgája |  g tejmentes margarin |  g pisztáciakrém % pisztáciából |  ek méz |  g sótlan pisztácia |  ml zabtej natrue barista pisztácia zabital |  g porcukor",
 "ing_gf": false,
 "ing_lf": false,
 "meal": "breakfast",
@@ -9492,6 +9492,20 @@
 "gf_certified": false
 },
 {
+"url": "https://www.nosalty.hu/recept/gesztenyekremleves",
+"title": "Gesztenyekrémleves",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/u2/07/gesztenyekremleves.jpg?w=1200&h=1200&s=f881c9380eb2cb03fb8581329c9e0f99",
+"category": "krémleves",
+"minutes": 50,
+"ing": " ek olívaolaj |  db salottahagyma |  ízlés szerint só |  közepes szár halványító zeller |  kis db pasztinák |  dl alaplé |  szál kakukkfű |  g gesztenye főtt |  dl habtejszín",
+"ing_gf": true,
+"ing_lf": false,
+"meal": "lunch",
+"gf": true,
+"lf": false,
+"gf_certified": true
+},
+{
 "url": "https://www.nosalty.hu/recept/tort-paszuly",
 "title": "Tört paszuly",
 "image": "https://image-api.nosalty.hu/nosalty/images/recipes/d6/t8/tort-paszuly.jpg?w=1200&h=1200&s=c406cb0babd77c647aaca10125df8b63",
@@ -9530,6 +9544,20 @@
 "ing_lf": true,
 "meal": "lunch",
 "gf": false,
+"lf": true,
+"gf_certified": false
+},
+{
+"url": "https://www.nosalty.hu/recept/sult-pisztrang-burgonya",
+"title": "Sült pisztráng vele pirult burgonyával",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Vp/dr/sult-pisztrang-burgonya.jpg?w=1200&h=1200&s=e15b29ed060132a61b639560b94c96f5",
+"category": "pisztrángreceptek",
+"minutes": 55,
+"ing": " g burgonya |  ek olívaolaj |  ízlés szerint só |  ízlés szerint bors |  dkg pisztráng db |  db citrom |  csokor kapor |  csokor petrezselyem",
+"ing_gf": true,
+"ing_lf": true,
+"meal": "lunch",
+"gf": true,
 "lf": true,
 "gf_certified": false
 },
@@ -9618,20 +9646,6 @@
 "gf_certified": false
 },
 {
-"url": "https://www.nosalty.hu/recept/gesztenyekremleves",
-"title": "Gesztenyekrémleves",
-"image": "https://image-api.nosalty.hu/nosalty/images/recipes/u2/07/gesztenyekremleves.jpg?w=1200&h=1200&s=f881c9380eb2cb03fb8581329c9e0f99",
-"category": "krémleves",
-"minutes": 50,
-"ing": " ek olívaolaj |  db salottahagyma |  ízlés szerint só |  közepes szár halványító zeller |  kis db pasztinák |  dl alaplé |  szál kakukkfű |  g gesztenye főtt |  dl habtejszín",
-"ing_gf": true,
-"ing_lf": false,
-"meal": "lunch",
-"gf": true,
-"lf": false,
-"gf_certified": true
-},
-{
 "url": "https://www.nosalty.hu/recept/bouillabaisse-a-franciak-hires-halaszleve",
 "title": "Bouillabaisse, a franciák legendás halászleve",
 "image": "https://image-api.nosalty.hu/nosalty/images/recipes/NU/Sf/bouillabaisse-a-franciak-hires-halaszleve.jpg?w=1200&h=1200&s=3b080114d3da9d8c998526b1f5356f55",
@@ -9657,20 +9671,6 @@
 "meal": "lunch",
 "gf": true,
 "lf": false,
-"gf_certified": false
-},
-{
-"url": "https://www.nosalty.hu/recept/sult-pisztrang-burgonya",
-"title": "Sült pisztráng vele pirult burgonyával",
-"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Vp/dr/sult-pisztrang-burgonya.jpg?w=1200&h=1200&s=e15b29ed060132a61b639560b94c96f5",
-"category": "pisztrángreceptek",
-"minutes": 55,
-"ing": " g burgonya |  ek olívaolaj |  ízlés szerint só |  ízlés szerint bors |  dkg pisztráng db |  db citrom |  csokor kapor |  csokor petrezselyem",
-"ing_gf": true,
-"ing_lf": true,
-"meal": "lunch",
-"gf": true,
-"lf": true,
 "gf_certified": false
 },
 {
@@ -10052,6 +10052,20 @@
 "gf_certified": false
 },
 {
+"url": "https://www.nosalty.hu/recept/csirke-borsmartas",
+"title": "Csirke borsmártásban, vagyis poulet au poivre",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/R8/Oo/csirke-borsmartas.jpg?w=1200&h=1200&s=208f0a3cb9281cf9703e677179b62a21",
+"category": "sült csirke",
+"minutes": 110,
+"ing": " g csirke egész |  teáskanál fekete bors egész |  tk rozmaring |  gerezd fokhagyma |  közepes db salottahagyma |  ízlés szerint só |  ml habtejszín",
+"ing_gf": true,
+"ing_lf": false,
+"meal": "lunch",
+"gf": true,
+"lf": false,
+"gf_certified": false
+},
+{
 "url": "https://www.nosalty.hu/recept/tejfolos-gombaporkolt",
 "title": "Tejfölös gombapörkölt",
 "image": "https://image-api.nosalty.hu/nosalty/images/recipes/gL/bW/tejfolos-gombaporkolt.jpeg?w=1200&h=1200&s=34202208d81c5d286bd0ab5d4c288341",
@@ -10076,20 +10090,6 @@
 "ing_lf": true,
 "meal": "lunch",
 "gf": true,
-"lf": true,
-"gf_certified": false
-},
-{
-"url": "https://www.nosalty.hu/recept/egyszeru-bableves",
-"title": "Egyszerű bableves",
-"image": "https://image-api.nosalty.hu/nosalty/images/recipes/3E/VX/egyszeru-bableves.jpeg?w=1200&h=1200&s=c70eb5b7e1a13b50ad315dcbe144d1a1",
-"category": "bableves",
-"minutes": 50,
-"ing": " g konzerv bab |  közepes db sárgarépa |  kis db fehérrépa |  ízlés szerint só |  ízlés szerint bors |  ízlés szerint füstölt pirospaprika |  ek finomliszt |  dkg kolbász |  dkg füstölt szalonna |  db vöröshagyma |  gerezd fokhagyma",
-"ing_gf": false,
-"ing_lf": true,
-"meal": "lunch",
-"gf": false,
 "lf": true,
 "gf_certified": false
 },
@@ -10833,20 +10833,6 @@
 "meal": "lunch",
 "gf": false,
 "lf": false,
-"gf_certified": false
-},
-{
-"url": "https://www.nosalty.hu/recept/tepsis-csirkecombok-vele-sult-hagymaval-almaval-es-sutotokkel",
-"title": "Tepsis csirkecombok vele sült hagymával, almával és sütőtökkel",
-"image": "https://image-api.nosalty.hu/nosalty/images/recipes/BP/hp/tepsis-csirkecombok-vele-sult-hagymaval-almaval-es-sutotokkel.jpg?w=1200&h=1200&s=20fe8fd66c6b9f2780b91d98d029878f",
-"category": "sült csirke",
-"minutes": 75,
-"ing": " db csirkecomb bőrös csontos |  g sütőtök nagyobb darabokra vágva |  közepes fej lilahagyma cikkekre vágva |  kis db alma nagyobb darabokra vágva |  gerezd fokhagyma egyben |  ek olívaolaj |  ek juharszirup |  ml balzsamecet |  szál rozmaring |  ízlés szerint zsálya |  ízlés szerint só |  ízlés szerint bors",
-"ing_gf": true,
-"ing_lf": true,
-"meal": "lunch",
-"gf": true,
-"lf": true,
 "gf_certified": false
 },
 {
@@ -11816,20 +11802,6 @@
 "gf_certified": false
 },
 {
-"url": "https://www.nosalty.hu/recept/husvet-sonkaleves-tejfol",
-"title": "Húsvéti sonkaleves tejfölösen",
-"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Y9/sK/husvet-sonkaleves-tejfol.jpg?w=1200&h=1200&s=91194a345aab8aa2643bdf84837f6622",
-"category": "raguleves",
-"minutes": 45,
-"ing": " g vaj |  db vöröshagyma |  gerezd fokhagyma |  dkg zöldségkeverék iglo nyári |  tk füstölt pirospaprika |  ek tárkony |  g tészta csipetke |  ízlés szerint bors |  dl sonkalé |  dl víz |  g tejföl |  ek étkezési keményítő |  g főtt sonka",
-"ing_gf": false,
-"ing_lf": false,
-"meal": "lunch",
-"gf": false,
-"lf": false,
-"gf_certified": false
-},
-{
 "url": "https://www.nosalty.hu/recept/lemon-pasta",
 "title": "Lemon pasta",
 "image": "https://image-api.nosalty.hu/nosalty/images/recipes/UB/CA/lemon-pasta.jpeg?w=1200&h=1200&s=9079808fcbf00b425f8fd72ba5a09619",
@@ -12177,6 +12149,20 @@
 "meal": "dinner",
 "gf": true,
 "lf": true,
+"gf_certified": false
+},
+{
+"url": "https://www.nosalty.hu/recept/lazac-wellington-modra",
+"title": "Wellington lazac",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/GT/jo/lazac-wellington-modra.jpg?w=1200&h=1200&s=f78301a0f87f33226afc46d4a46c70e3",
+"category": "lazacreceptek",
+"minutes": 60,
+"ing": " dkg lazac |  db citrom |  ízlés szerint bors |  ízlés szerint só |  teáskanál olívaolaj |  dkg spenót |  ízlés szerint fokhagyma |  ek zsemlemorzsa |  g pecorino sajt |  ek kapribogyó |  g krémsajt a kenéshez |  g leveles tészta  csomag |  ek mustár |  db tojás",
+"ing_gf": false,
+"ing_lf": false,
+"meal": "dinner",
+"gf": false,
+"lf": false,
 "gf_certified": false
 },
 {
@@ -13930,6 +13916,20 @@
 "gf_certified": false
 },
 {
+"url": "https://www.nosalty.hu/recept/husvet-sonkaleves-tejfol",
+"title": "Húsvéti sonkaleves tejfölösen",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/Y9/sK/husvet-sonkaleves-tejfol.jpg?w=1200&h=1200&s=91194a345aab8aa2643bdf84837f6622",
+"category": "raguleves",
+"minutes": 45,
+"ing": " g vaj |  db vöröshagyma |  gerezd fokhagyma |  dkg zöldségkeverék iglo nyári |  tk füstölt pirospaprika |  ek tárkony |  g tészta csipetke |  ízlés szerint bors |  dl sonkalé |  dl víz |  g tejföl |  ek étkezési keményítő |  g főtt sonka",
+"ing_gf": false,
+"ing_lf": false,
+"meal": "dinner",
+"gf": false,
+"lf": false,
+"gf_certified": false
+},
+{
 "url": "https://www.nosalty.hu/recept/baconos-turos-teszta",
 "title": "Baconös túrós tészta",
 "image": "https://image-api.nosalty.hu/nosalty/images/recipes/zo/sh/baconos-turos-teszta.jpeg?w=1200&h=1200&s=ce1ee9d67ecfa04818cf4a2078155e20",
@@ -14361,34 +14361,6 @@
 "meal": "dinner",
 "gf": false,
 "lf": false,
-"gf_certified": false
-},
-{
-"url": "https://www.nosalty.hu/recept/petrezselymes-ujkrumpli-ujhagymaval",
-"title": "Petrezselymes újkrumpli újhagymával",
-"image": "https://image-api.nosalty.hu/nosalty/images/recipes/nQ/Eb/petrezselymes-ujkrumpli-ujhagymaval.jpg?w=1200&h=1200&s=8803441b636c7c4367f84a95d99183db",
-"category": "krumpliköret",
-"minutes": 26,
-"ing": " kg újkrumpli |  csokor petrezselyem ízlés szerint |  közepes db újhagyma |  ízlés szerint só |  ek tejmentes margarin vagy vaj |  ek olívaolaj",
-"ing_gf": true,
-"ing_lf": false,
-"meal": "dinner",
-"gf": true,
-"lf": false,
-"gf_certified": false
-},
-{
-"url": "https://www.nosalty.hu/recept/repahummusz-grillgombaval",
-"title": "Répahummusz grillgombával",
-"image": "https://image-api.nosalty.hu/nosalty/images/recipes/RO/4L/repahummusz-grillgombaval.jpeg?w=1200&h=1200&s=8f7e2cee51e85f2a2d7e5fbc43513dbf",
-"category": "hummusz",
-"minutes": 35,
-"ing": " g csiperkegomba grill steak cut (vastag szelet) |  g sárgarépa |  g csicseriborsó (konzerv) főtt |  ízlés szerint fokhagyma |  ízlés szerint koriander |  db tortilla lap |  ek olívaolaj |  ízlés szerint só |  ízlés szerint bors |  ízlés szerint menta |  teáskanál víz",
-"ing_gf": false,
-"ing_lf": true,
-"meal": "dinner",
-"gf": false,
-"lf": true,
 "gf_certified": false
 },
 {
@@ -17052,6 +17024,20 @@
 "gf_certified": false
 },
 {
+"url": "https://www.nosalty.hu/recept/zserbo-hagyomanyos",
+"title": "Zserbó hagyományosan",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/fT/Bw/zserbo-hagyomanyos.jpg?w=1200&h=1200&s=b591c1f34b998ad142c0f3d1a743a444",
+"category": "zserbó",
+"minutes": 70,
+"ing": " g finomliszt |  db tojássárgája |  g sertészsír |  g vaj |  g friss élesztő |  g sütőpor fél csomag |  g tejföl |  dl tej |  csomag vaníliás cukor |  g porcukor |  ek citromhéj |  ek narancshéj |  g cukor |  g dió darált |  citromból nyert citromhéj |  narancsból nyert narancshéj |  csipet fahéj opcionális |  g sárgabaracklekvár |  ml rumaroma opcionális |  g étcsokoládé a tetejére",
+"ing_gf": false,
+"ing_lf": false,
+"meal": "dessert",
+"gf": false,
+"lf": false,
+"gf_certified": false
+},
+{
 "url": "https://www.nosalty.hu/recept/unnepi-bejgli-mak-szilva-pisztacia-narancs",
 "title": "Ünnepi mákos-szilvás és pisztáciás-narancsos bejgli, ahogy Dévay Gabriella készíti",
 "image": "https://image-api.nosalty.hu/nosalty/images/recipes/Cz/dU/unnepi-bejgli-mak-szilva-pisztacia-narancs.jpg?w=1200&h=1200&s=f288e4632735ffb73a03cbd1b8be653c",
@@ -17072,20 +17058,6 @@
 "category": "hókifli",
 "minutes": 55,
 "ing": " g dió |  csipet só |  g finomliszt |  g vaj |  narancsból nyert narancshéj |  citromból nyert citromhéj |  ízlés szerint vanília |  g porcukor |  ek vaníliás cukor vaníliás porcukor",
-"ing_gf": false,
-"ing_lf": false,
-"meal": "dessert",
-"gf": false,
-"lf": false,
-"gf_certified": false
-},
-{
-"url": "https://www.nosalty.hu/recept/zserbo-hagyomanyos",
-"title": "Zserbó hagyományosan",
-"image": "https://image-api.nosalty.hu/nosalty/images/recipes/fT/Bw/zserbo-hagyomanyos.jpg?w=1200&h=1200&s=b591c1f34b998ad142c0f3d1a743a444",
-"category": "zserbó",
-"minutes": 70,
-"ing": " g finomliszt |  db tojássárgája |  g sertészsír |  g vaj |  g friss élesztő |  g sütőpor fél csomag |  g tejföl |  dl tej |  csomag vaníliás cukor |  g porcukor |  ek citromhéj |  ek narancshéj |  g cukor |  g dió darált |  citromból nyert citromhéj |  narancsból nyert narancshéj |  csipet fahéj opcionális |  g sárgabaracklekvár |  ml rumaroma opcionális |  g étcsokoládé a tetejére",
 "ing_gf": false,
 "ing_lf": false,
 "meal": "dessert",
@@ -17206,6 +17178,20 @@
 "gf_certified": false
 },
 {
+"url": "https://www.nosalty.hu/recept/kokuszcsok-egyszeru",
+"title": "Kókuszcsók",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/SN/Eg/kokuszcsok-egyszeru.jpg?w=1200&h=1200&s=0c2fb88b90c892b45542c36ca6d204fe",
+"category": "kókuszcsók",
+"minutes": 30,
+"ing": " db tojásfehérje |  csipet só |  g nádcukor |  g kandírozott citromhéj kandírozott gyömbér |  narancsból nyert narancshéj |  g törökmogyoró |  g kókuszreszelék |  g étcsokoládé |  teáskanál olívaolaj",
+"ing_gf": true,
+"ing_lf": true,
+"meal": "dessert",
+"gf": true,
+"lf": true,
+"gf_certified": true
+},
+{
 "url": "https://www.nosalty.hu/recept/szederlekvar",
 "title": "Szederlekvár",
 "image": "https://image-api.nosalty.hu/nosalty/images/recipes/g4/dH/szederlekvar.jpg?w=1200&h=1200&s=e85f3f521d58ada2255aa7a191758c04",
@@ -17288,20 +17274,6 @@
 "gf": true,
 "lf": false,
 "gf_certified": false
-},
-{
-"url": "https://www.nosalty.hu/recept/kokuszcsok-egyszeru",
-"title": "Kókuszcsók",
-"image": "https://image-api.nosalty.hu/nosalty/images/recipes/SN/Eg/kokuszcsok-egyszeru.jpg?w=1200&h=1200&s=0c2fb88b90c892b45542c36ca6d204fe",
-"category": "kókuszcsók",
-"minutes": 30,
-"ing": " db tojásfehérje |  csipet só |  g nádcukor |  g kandírozott citromhéj kandírozott gyömbér |  narancsból nyert narancshéj |  g törökmogyoró |  g kókuszreszelék |  g étcsokoládé |  teáskanál olívaolaj",
-"ing_gf": true,
-"ing_lf": true,
-"meal": "dessert",
-"gf": true,
-"lf": true,
-"gf_certified": true
 },
 {
 "url": "https://www.nosalty.hu/recept/turos-retes-hazilag",
@@ -17486,20 +17458,6 @@
 "gf_certified": false
 },
 {
-"url": "https://www.nosalty.hu/recept/kokusz-barack-mini-repatorta",
-"title": "Kókuszos-barackos mini répatorták",
-"image": "https://image-api.nosalty.hu/nosalty/images/recipes/A1/tA/kokusz-barack-mini-repatorta.jpg?w=1200&h=1200&s=7d6586eaf7a66ea8eaa6b718209d6464",
-"category": "reform süti",
-"minutes": 75,
-"ing": " g cukor |  g kukoricakeményítő |  g agar-agar |  g kókusztej zsíros |  csipet só |  db vanília |  g sárgarépa |  g aszalt sárgabarack |  g mandula |  g nádcukor |  ml mandulatej |  g napraforgó olaj |  tk almaecet |  g finomliszt |  g mandulaliszt |  g sütőpor |  késhegynyi szódabikarbóna |  csipet só |  kk fahéj |  cm gyömbér |  g sárgabarack |  g maracuja passiógyümölcslé |  g cukor |  g pektin |  db sárgarépa |  dl narancslé frissen facsart kb  narancs leve |  g cukor",
-"ing_gf": false,
-"ing_lf": false,
-"meal": "dessert",
-"gf": false,
-"lf": false,
-"gf_certified": false
-},
-{
 "url": "https://www.nosalty.hu/recept/forro-csokolade-pumpkin-spice",
 "title": "Pumpkin spice forró csoki",
 "image": "https://image-api.nosalty.hu/nosalty/images/recipes/xg/Vx/forro-csokolade-pumpkin-spice.jpg?w=1200&h=1200&s=83f817ec3585cd478a630f65b2b1ff33",
@@ -17510,6 +17468,20 @@
 "ing_lf": false,
 "meal": "dessert",
 "gf": true,
+"lf": false,
+"gf_certified": false
+},
+{
+"url": "https://www.nosalty.hu/recept/kokusz-barack-mini-repatorta",
+"title": "Kókuszos-barackos mini répatorták",
+"image": "https://image-api.nosalty.hu/nosalty/images/recipes/A1/tA/kokusz-barack-mini-repatorta.jpg?w=1200&h=1200&s=7d6586eaf7a66ea8eaa6b718209d6464",
+"category": "reform süti",
+"minutes": 75,
+"ing": " g cukor |  g kukoricakeményítő |  g agar-agar |  g kókusztej zsíros |  csipet só |  db vanília |  g sárgarépa |  g aszalt sárgabarack |  g mandula |  g nádcukor |  ml mandulatej |  g napraforgó olaj |  tk almaecet |  g finomliszt |  g mandulaliszt |  g sütőpor |  késhegynyi szódabikarbóna |  csipet só |  kk fahéj |  cm gyömbér |  g sárgabarack |  g maracuja passiógyümölcslé |  g cukor |  g pektin |  db sárgarépa |  dl narancslé frissen facsart kb  narancs leve |  g cukor",
+"ing_gf": false,
+"ing_lf": false,
+"meal": "dessert",
+"gf": false,
 "lf": false,
 "gf_certified": false
 },
